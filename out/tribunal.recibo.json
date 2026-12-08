@@ -1,0 +1,287 @@
+{
+ "estacion": "Tribunal",
+ "tipologia": "dos_niveles",
+ "largo_anden_m": 115,
+ "losas": [
+  {
+   "id": "vest1",
+   "tipo": "vestibulo",
+   "cx": 32.94642857142857,
+   "cz": 0.0,
+   "largo": 169.39285714285714,
+   "ancho": 16.0,
+   "cota": -11.899999999999999,
+   "yaw": 0.0
+  },
+  {
+   "id": "anden_1",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": 0.0,
+   "largo": 115,
+   "ancho": 8.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "pozo_1",
+   "tipo": "descansillo",
+   "cx": 71.5,
+   "cz": 0.0,
+   "largo": 18.0,
+   "ancho": 5.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "enlace_1",
+   "tipo": "pasillo",
+   "cx": 64.5,
+   "cz": 3.5,
+   "largo": 17.0,
+   "ancho": 3.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "anden_2",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": 0.0,
+   "largo": 115,
+   "ancho": 8.0,
+   "cota": -28.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "pozo_2",
+   "tipo": "descansillo",
+   "cx": 99.07142857142857,
+   "cz": 0.0,
+   "largo": 35.142857142857146,
+   "ancho": 5.0,
+   "cota": -28.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "enlace_2",
+   "tipo": "pasillo",
+   "cx": 78.28571428571428,
+   "cz": -3.5,
+   "largo": 44.57142857142857,
+   "ancho": 3.0,
+   "cota": -28.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "boca_1",
+   "tipo": "boca",
+   "cx": -24.3,
+   "cz": 0.0,
+   "largo": 24.4,
+   "ancho": 4.0,
+   "cota": 0.0,
+   "yaw": 0.0
+  }
+ ],
+ "vias": [
+  {
+   "id": "via_1a",
+   "cx": 0.0,
+   "cz": -5.3,
+   "largo": 155,
+   "cota": -20.0
+  },
+  {
+   "id": "via_1b",
+   "cx": 0.0,
+   "cz": 5.3,
+   "largo": 155,
+   "cota": -20.0
+  },
+  {
+   "id": "via_2a",
+   "cx": 0.0,
+   "cz": -5.3,
+   "largo": 155,
+   "cota": -30.0
+  },
+  {
+   "id": "via_2b",
+   "cx": 0.0,
+   "cz": 5.3,
+   "largo": 155,
+   "cota": -30.0
+  }
+ ],
+ "escaleras": [
+  {
+   "id": "esc1",
+   "pie": [
+    77.5,
+    0.0
+   ],
+   "cabeza": [
+    65.5,
+    0.0
+   ],
+   "cota_pie": -11.899999999999999,
+   "cota_cabeza": -18.9,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc2",
+   "pie": [
+    113.64285714285714,
+    0.0
+   ],
+   "cabeza": [
+    84.5,
+    0.0
+   ],
+   "cota_pie": -11.899999999999999,
+   "cota_cabeza": -28.9,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc3",
+   "pie": [
+    -14.100000000000001,
+    0.0
+   ],
+   "cabeza": [
+    -34.5,
+    0.0
+   ],
+   "cota_pie": 0.0,
+   "cota_cabeza": -11.899999999999999,
+   "ancho": 2.4
+  }
+ ],
+ "volumenes": [
+  {
+   "id": "esc1",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     65.5,
+     -18.9,
+     -1.2000000000000006
+    ],
+    "max": [
+     77.5,
+     -11.899999999999999,
+     1.2000000000000006
+    ]
+   }
+  },
+  {
+   "id": "esc2",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     84.5,
+     -28.9,
+     -1.2000000000000017
+    ],
+    "max": [
+     113.64285714285714,
+     -11.899999999999999,
+     1.2000000000000017
+    ]
+   }
+  },
+  {
+   "id": "esc3",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -34.5,
+     -11.899999999999999,
+     -1.2000000000000013
+    ],
+    "max": [
+     -14.100000000000001,
+     0.0,
+     1.2000000000000013
+    ]
+   }
+  }
+ ],
+ "enlaces": [
+  [
+   "vest1",
+   "esc1"
+  ],
+  [
+   "esc1",
+   "pozo_1"
+  ],
+  [
+   "pozo_1",
+   "anden_1"
+  ],
+  [
+   "vest1",
+   "esc2"
+  ],
+  [
+   "esc2",
+   "pozo_2"
+  ],
+  [
+   "pozo_2",
+   "anden_2"
+  ],
+  [
+   "boca_1",
+   "esc3"
+  ],
+  [
+   "esc3",
+   "vest1"
+  ]
+ ],
+ "_colocacion": {
+  "yaw_deg": 77.2,
+  "origen_xz": [
+   40.1,
+   10.9
+  ],
+  "fuente": "traza real M4_Tramos (CRTM)"
+ },
+ "_cotas": {
+  "0": {
+   "cota_m": 0,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "calle"
+   ]
+  },
+  "-1": {
+   "cota_m": -10,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "vestibulo"
+   ]
+  },
+  "-2": {
+   "cota_m": -20,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "anden"
+   ]
+  },
+  "-3": {
+   "cota_m": -30,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "anden"
+   ]
+  }
+ },
+ "triangulos": 3816,
+ "bytes": 264884,
+ "entregable": true,
+ "validado_por": "scripts/recorrido.py · 3 invariantes"
+}

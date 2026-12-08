@@ -1,0 +1,201 @@
+{
+ "estacion": "Sol",
+ "tipologia": "lateral",
+ "largo_anden_m": 90,
+ "losas": [
+  {
+   "id": "anden_1",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": -7.05,
+   "largo": 90,
+   "ancho": 4.0,
+   "cota": 1.1,
+   "yaw": 0.0
+  },
+  {
+   "id": "anden_2",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": 7.05,
+   "largo": 90,
+   "ancho": 4.0,
+   "cota": 1.1,
+   "yaw": 0.0
+  },
+  {
+   "id": "vest1",
+   "tipo": "vestibulo",
+   "cx": 0.0,
+   "cz": 0.0,
+   "largo": 72.0,
+   "ancho": 18.1,
+   "cota": 0.0,
+   "yaw": 0.0
+  },
+  {
+   "id": "boca_1",
+   "tipo": "boca",
+   "cx": -27.114285714285714,
+   "cz": -7.05,
+   "largo": 6.0,
+   "ancho": 4.0,
+   "cota": 0.0,
+   "yaw": 0.0
+  },
+  {
+   "id": "boca_2",
+   "tipo": "boca",
+   "cx": -27.114285714285714,
+   "cz": 7.05,
+   "largo": 6.0,
+   "ancho": 4.0,
+   "cota": 0.0,
+   "yaw": 0.0
+  }
+ ],
+ "vias": [
+  {
+   "id": "via_1",
+   "cx": 0.0,
+   "cz": -3.75,
+   "largo": 130,
+   "cota": 0
+  },
+  {
+   "id": "via_2",
+   "cx": 0.0,
+   "cz": 3.75,
+   "largo": 130,
+   "cota": 0
+  }
+ ],
+ "escaleras": [
+  {
+   "id": "esc1",
+   "pie": [
+    -25.114285714285714,
+    -7.05
+   ],
+   "cabeza": [
+    -27.0,
+    -7.05
+   ],
+   "cota_pie": 0.0,
+   "cota_cabeza": 1.1,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc2",
+   "pie": [
+    -25.114285714285714,
+    7.05
+   ],
+   "cabeza": [
+    -27.0,
+    7.05
+   ],
+   "cota_pie": 0.0,
+   "cota_cabeza": 1.1,
+   "ancho": 2.4
+  }
+ ],
+ "volumenes": [
+  {
+   "id": "esc1",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -27.0,
+     0.0,
+     -8.25
+    ],
+    "max": [
+     -25.114285714285714,
+     1.1,
+     -5.85
+    ]
+   }
+  },
+  {
+   "id": "esc2",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -27.0,
+     0.0,
+     5.85
+    ],
+    "max": [
+     -25.114285714285714,
+     1.1,
+     8.25
+    ]
+   }
+  }
+ ],
+ "enlaces": [
+  [
+   "vest1",
+   "esc1"
+  ],
+  [
+   "esc1",
+   "anden_1"
+  ],
+  [
+   "vest1",
+   "esc2"
+  ],
+  [
+   "esc2",
+   "anden_2"
+  ],
+  [
+   "boca_1",
+   "vest1"
+  ],
+  [
+   "boca_2",
+   "vest1"
+  ]
+ ],
+ "_colocacion": {
+  "yaw_deg": -170.6,
+  "origen_xz": [
+   -40.5,
+   -22.4
+  ],
+  "fuente": "traza real M4_Tramos (CRTM)"
+ },
+ "_cotas": {
+  "0": {
+   "cota_m": 0,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "calle",
+    "vestibulo",
+    "anden"
+   ]
+  },
+  "-1": {
+   "cota_m": -10,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "correspondencia",
+    "vestibulo"
+   ]
+  },
+  "-2": {
+   "cota_m": -20,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "vestibulo"
+   ]
+  }
+ },
+ "triangulos": 876,
+ "bytes": 61108,
+ "entregable": true,
+ "validado_por": "scripts/recorrido.py · 3 invariantes"
+}

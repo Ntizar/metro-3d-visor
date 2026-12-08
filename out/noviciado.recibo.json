@@ -1,13 +1,242 @@
 {
  "estacion": "Noviciado",
- "id": "noviciado",
- "glb": "out/noviciado.glb",
- "bytes": 712312,
- "triangulos": 12432,
- "primitivas": 663,
- "segundos": 0.022,
- "glb_valido": true,
- "cotas": {
+ "tipologia": "lateral",
+ "largo_anden_m": 60,
+ "losas": [
+  {
+   "id": "anden_1",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": -7.05,
+   "largo": 60,
+   "ancho": 4.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "anden_2",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": 7.05,
+   "largo": 60,
+   "ancho": 4.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "vest1",
+   "tipo": "vestibulo",
+   "cx": 0.0,
+   "cz": 0.0,
+   "largo": 48.0,
+   "ancho": 18.1,
+   "cota": -11.899999999999999,
+   "yaw": 0.0
+  },
+  {
+   "id": "boca_1",
+   "tipo": "boca",
+   "cx": 6.200000000000001,
+   "cz": -7.05,
+   "largo": 24.4,
+   "ancho": 4.0,
+   "cota": 0.0,
+   "yaw": 0.0
+  },
+  {
+   "id": "boca_2",
+   "tipo": "boca",
+   "cx": 6.200000000000001,
+   "cz": 7.05,
+   "largo": 24.4,
+   "ancho": 4.0,
+   "cota": 0.0,
+   "yaw": 0.0
+  }
+ ],
+ "vias": [
+  {
+   "id": "via_1",
+   "cx": 0.0,
+   "cz": -3.75,
+   "largo": 100,
+   "cota": -20
+  },
+  {
+   "id": "via_2",
+   "cx": 0.0,
+   "cz": 3.75,
+   "largo": 100,
+   "cota": -20
+  }
+ ],
+ "escaleras": [
+  {
+   "id": "esc1",
+   "pie": [
+    -5.999999999999998,
+    -7.05
+   ],
+   "cabeza": [
+    -18.0,
+    -7.05
+   ],
+   "cota_pie": -11.899999999999999,
+   "cota_cabeza": -18.9,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc2",
+   "pie": [
+    -5.999999999999998,
+    7.05
+   ],
+   "cabeza": [
+    -18.0,
+    7.05
+   ],
+   "cota_pie": -11.899999999999999,
+   "cota_cabeza": -18.9,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc3",
+   "pie": [
+    16.4,
+    -7.05
+   ],
+   "cabeza": [
+    -3.9999999999999982,
+    -7.05
+   ],
+   "cota_pie": 0.0,
+   "cota_cabeza": -11.899999999999999,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc4",
+   "pie": [
+    16.4,
+    7.05
+   ],
+   "cabeza": [
+    -3.9999999999999982,
+    7.05
+   ],
+   "cota_pie": 0.0,
+   "cota_cabeza": -11.899999999999999,
+   "ancho": 2.4
+  }
+ ],
+ "volumenes": [
+  {
+   "id": "esc1",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -18.0,
+     -18.9,
+     -8.25
+    ],
+    "max": [
+     -5.999999999999999,
+     -11.899999999999999,
+     -5.85
+    ]
+   }
+  },
+  {
+   "id": "esc2",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -18.0,
+     -18.9,
+     5.85
+    ],
+    "max": [
+     -5.999999999999999,
+     -11.899999999999999,
+     8.25
+    ]
+   }
+  },
+  {
+   "id": "esc3",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -3.999999999999999,
+     -11.899999999999999,
+     -8.250000000000002
+    ],
+    "max": [
+     16.4,
+     0.0,
+     -5.849999999999999
+    ]
+   }
+  },
+  {
+   "id": "esc4",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -3.999999999999999,
+     -11.899999999999999,
+     5.849999999999999
+    ],
+    "max": [
+     16.4,
+     0.0,
+     8.250000000000002
+    ]
+   }
+  }
+ ],
+ "enlaces": [
+  [
+   "vest1",
+   "esc1"
+  ],
+  [
+   "esc1",
+   "anden_1"
+  ],
+  [
+   "vest1",
+   "esc2"
+  ],
+  [
+   "esc2",
+   "anden_2"
+  ],
+  [
+   "boca_1",
+   "esc3"
+  ],
+  [
+   "esc3",
+   "vest1"
+  ],
+  [
+   "boca_2",
+   "esc4"
+  ],
+  [
+   "esc4",
+   "vest1"
+  ]
+ ],
+ "_colocacion": {
+  "yaw_deg": -84.0,
+  "origen_xz": [
+   -1.8,
+   5.0
+  ],
+  "fuente": "traza real M4_Tramos (CRTM)"
+ },
+ "_cotas": {
   "0": {
    "cota_m": 0,
    "fuente": "estimada (10 m/nivel; confianza baja)",
@@ -37,21 +266,8 @@
    ]
   }
  },
- "cotas_estimadas": true,
- "envolvente_m": [
-  343.2,
-  207.2
- ],
- "cuarentena": [],
- "avisos": [],
- "elementos_osm": {
-  "boca": 1,
-  "escalera_fija": 5,
-  "pasillo": 1,
-  "edificio": 128
- },
- "elementos_esquematicos": false,
- "andenes_dibujados": 2,
- "fallos": [],
- "entregable": true
+ "triangulos": 3372,
+ "bytes": 235240,
+ "entregable": true,
+ "validado_por": "scripts/recorrido.py · 3 invariantes"
 }

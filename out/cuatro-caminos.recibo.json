@@ -1,13 +1,256 @@
 {
  "estacion": "Cuatro Caminos",
- "id": "cuatro-caminos",
- "glb": "out/cuatro-caminos.glb",
- "bytes": 1812820,
- "triangulos": 27652,
- "primitivas": 2015,
- "segundos": 0.073,
- "glb_valido": true,
- "cotas": {
+ "tipologia": "dos_niveles",
+ "largo_anden_m": 115,
+ "losas": [
+  {
+   "id": "vest1",
+   "tipo": "vestibulo",
+   "cx": 45.80357142857143,
+   "cz": 0.0,
+   "largo": 195.10714285714286,
+   "ancho": 16.0,
+   "cota": -11.899999999999999,
+   "yaw": 0.0
+  },
+  {
+   "id": "anden_1",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": 0.0,
+   "largo": 115,
+   "ancho": 8.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "pozo_1",
+   "tipo": "descansillo",
+   "cx": 71.5,
+   "cz": 0.0,
+   "largo": 18.0,
+   "ancho": 5.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "enlace_1",
+   "tipo": "pasillo",
+   "cx": 64.5,
+   "cz": 3.5,
+   "largo": 17.0,
+   "ancho": 3.0,
+   "cota": -18.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "anden_2",
+   "tipo": "anden",
+   "cx": 0.0,
+   "cz": 0.0,
+   "largo": 115,
+   "ancho": 8.0,
+   "cota": -43.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "pozo_2",
+   "tipo": "descansillo",
+   "cx": 111.92857142857143,
+   "cz": 0.0,
+   "largo": 60.85714285714286,
+   "ancho": 5.0,
+   "cota": -43.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "enlace_2",
+   "tipo": "pasillo",
+   "cx": 84.71428571428572,
+   "cz": -3.5,
+   "largo": 57.42857142857143,
+   "ancho": 3.0,
+   "cota": -43.9,
+   "yaw": 0.0
+  },
+  {
+   "id": "boca_1",
+   "tipo": "boca",
+   "cx": -24.3,
+   "cz": 0.0,
+   "largo": 24.4,
+   "ancho": 4.0,
+   "cota": 0.0,
+   "yaw": 0.0
+  }
+ ],
+ "vias": [
+  {
+   "id": "via_1a",
+   "cx": 0.0,
+   "cz": -5.3,
+   "largo": 155,
+   "cota": -20.0
+  },
+  {
+   "id": "via_1b",
+   "cx": 0.0,
+   "cz": 5.3,
+   "largo": 155,
+   "cota": -20.0
+  },
+  {
+   "id": "via_2a",
+   "cx": 0.0,
+   "cz": -5.3,
+   "largo": 155,
+   "cota": -45.0
+  },
+  {
+   "id": "via_2b",
+   "cx": 0.0,
+   "cz": 5.3,
+   "largo": 155,
+   "cota": -45.0
+  }
+ ],
+ "escaleras": [
+  {
+   "id": "esc1",
+   "pie": [
+    77.5,
+    0.0
+   ],
+   "cabeza": [
+    65.5,
+    0.0
+   ],
+   "cota_pie": -11.899999999999999,
+   "cota_cabeza": -18.9,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc2",
+   "pie": [
+    139.35714285714286,
+    0.0
+   ],
+   "cabeza": [
+    84.5,
+    0.0
+   ],
+   "cota_pie": -11.899999999999999,
+   "cota_cabeza": -43.9,
+   "ancho": 2.4
+  },
+  {
+   "id": "esc3",
+   "pie": [
+    -14.100000000000001,
+    0.0
+   ],
+   "cabeza": [
+    -34.5,
+    0.0
+   ],
+   "cota_pie": 0.0,
+   "cota_cabeza": -11.899999999999999,
+   "ancho": 2.4
+  }
+ ],
+ "volumenes": [
+  {
+   "id": "esc1",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     65.5,
+     -18.9,
+     -1.2000000000000006
+    ],
+    "max": [
+     77.5,
+     -11.899999999999999,
+     1.2000000000000006
+    ]
+   }
+  },
+  {
+   "id": "esc2",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     84.5,
+     -43.9,
+     -1.2000000000000033
+    ],
+    "max": [
+     139.35714285714286,
+     -11.899999999999999,
+     1.2000000000000033
+    ]
+   }
+  },
+  {
+   "id": "esc3",
+   "tipo": "escalera",
+   "caja": {
+    "min": [
+     -34.5,
+     -11.899999999999999,
+     -1.2000000000000013
+    ],
+    "max": [
+     -14.100000000000001,
+     0.0,
+     1.2000000000000013
+    ]
+   }
+  }
+ ],
+ "enlaces": [
+  [
+   "vest1",
+   "esc1"
+  ],
+  [
+   "esc1",
+   "pozo_1"
+  ],
+  [
+   "pozo_1",
+   "anden_1"
+  ],
+  [
+   "vest1",
+   "esc2"
+  ],
+  [
+   "esc2",
+   "pozo_2"
+  ],
+  [
+   "pozo_2",
+   "anden_2"
+  ],
+  [
+   "boca_1",
+   "esc3"
+  ],
+  [
+   "esc3",
+   "vest1"
+  ]
+ ],
+ "_colocacion": {
+  "yaw_deg": 92.1,
+  "origen_xz": [
+   -4.9,
+   124.2
+  ],
+  "fuente": "traza real M4_Tramos (CRTM)"
+ },
+ "_cotas": {
   "0": {
    "cota_m": 0,
    "fuente": "estimada (10 m/nivel; confianza baja)",
@@ -37,19 +280,8 @@
    ]
   }
  },
- "cotas_estimadas": true,
- "envolvente_m": [
-  168.6,
-  226.3
- ],
- "cuarentena": [],
- "avisos": [],
- "elementos_osm": {
-  "boca": 6,
-  "edificio": 107
- },
- "elementos_esquematicos": false,
- "andenes_dibujados": 6,
- "fallos": [],
- "entregable": true
+ "triangulos": 4848,
+ "bytes": 337340,
+ "entregable": true,
+ "validado_por": "scripts/recorrido.py · 3 invariantes"
 }
