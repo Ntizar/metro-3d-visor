@@ -2,10 +2,10 @@
  "estacion": "Nuevos Ministerios",
  "id": "nuevos-ministerios",
  "glb": "out/nuevos-ministerios.glb",
- "bytes": 1078980,
- "triangulos": 15640,
- "primitivas": 1268,
- "segundos": 0.035,
+ "bytes": 1097668,
+ "triangulos": 15928,
+ "primitivas": 1292,
+ "segundos": 0.042,
  "glb_valido": true,
  "cotas": {
   "0": {

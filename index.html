@@ -46,6 +46,7 @@
       <button data-vista="perspectiva" class="on">Perspectiva</button>
       <button data-vista="planta">Planta</button>
       <button data-vista="alzado">Alzado</button>
+      <button data-vista="detalle">Detalle</button>
     </div>
     <div id="datos" style="margin-top:14px"></div>
     <div class="legend">
@@ -145,18 +146,54 @@ function cajaDeEstacion(obj) {
   return hay ? caja : new THREE.Box3().setFromObject(obj);
 }
 
+function aplicarContexto() {
+  // En 'detalle' el contexto estorba: la camara entra dentro de las manzanas y lo tapa todo.
+  if (!actual) return;
+  const ocultar = vista === 'detalle';
+  actual.traverse(o => {
+    if (!o.isMesh) return;
+    const n = o.name || '';
+    // En detalle fuera el contexto Y los tuneles: sus paredes llenan la pantalla de cerca.
+    if (n.startsWith('edificio') || n.startsWith('calle') || n.startsWith('tunel')) {
+      o.visible = !ocultar;
+    }
+  });
+}
+
+function cajaNucleo(obj) {
+  // El nucleo de la estacion: andenes, vestibulos, tren, escaleras de ruta y tornos.
+  // El centro de TODA la caja cae entre accesos dispersos y encuadra vacio.
+  const NUCLEO = ['anden', 'vest', 'tren', 'escruta', 'torno', 'rellano', 'suelo', 'andenosm'];
+  const caja = new THREE.Box3();
+  let hay = false;
+  const tmp = new THREE.Box3();
+  obj.traverse(o => {
+    if (!o.isMesh) return;
+    const n = o.name || '';
+    if (!NUCLEO.some(p => n.startsWith(p))) return;
+    tmp.setFromObject(o);
+    caja.union(tmp); hay = true;
+  });
+  return hay ? caja : null;
+}
+
 function encuadrar() {
   if (!cajaActual) return;
-  const centro = cajaActual.getCenter(new THREE.Vector3());
-  const tam = cajaActual.getSize(new THREE.Vector3());
-  const maxDim = Math.max(tam.x, tam.y, tam.z);
+  aplicarContexto();
+  const caja = (vista === 'detalle' && actual && cajaNucleo(actual)) || cajaActual;
+  const centro = caja.getCenter(new THREE.Vector3());
+  const tam = caja.getSize(new THREE.Vector3());
   const fovV = THREE.MathUtils.degToRad(camara.fov);
   const fovH = 2 * Math.atan(Math.tan(fovV / 2) * camara.aspect);
-  const dist = (maxDim / 2) / Math.tan(Math.min(fovV, fovH) / 2) * 1.15;
+  let marco = Math.max(tam.x, tam.y, tam.z);
+  // 'detalle': encuadra solo el nucleo (120 m) para ver escaleras, tornos y tren.
+  if (vista === 'detalle') marco = Math.min(marco, 120);
+  const dist = (marco / 2) / Math.tan(Math.min(fovV, fovH) / 2) * 1.15;
   controles.target.copy(centro);
   let dir;
   if (vista === 'planta') dir = new THREE.Vector3(0.001, 1, 0.001).normalize();
   else if (vista === 'alzado') dir = new THREE.Vector3(1, 0.02, 0.001).normalize();
+  else if (vista === 'detalle') dir = new THREE.Vector3(0.8, 0.45, 0.8).normalize();
   else dir = DIR_PERSPECTIVA.clone();
   camara.position.copy(centro).add(dir.multiplyScalar(dist));
   controles.update();
@@ -265,7 +302,7 @@ renderer.setAnimationLoop(() => { controles.update(); renderer.render(escena, ca
 const pedida = new URLSearchParams(location.search).get('est');
 sel.value = ESTACIONES.some(e => e.id === pedida) ? pedida : ESTACIONES[0].id;
 const vistaPedida = new URLSearchParams(location.search).get('vista');
-if (['planta', 'alzado', 'perspectiva'].includes(vistaPedida)) {
+if (['planta', 'alzado', 'perspectiva', 'detalle'].includes(vistaPedida)) {
   vista = vistaPedida;
   document.querySelectorAll('[data-vista]').forEach(b =>
     b.classList.toggle('on', b.dataset.vista === vistaPedida));

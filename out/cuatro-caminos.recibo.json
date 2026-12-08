@@ -2,10 +2,10 @@
  "estacion": "Cuatro Caminos",
  "id": "cuatro-caminos",
  "glb": "out/cuatro-caminos.glb",
- "bytes": 1808020,
- "triangulos": 27568,
- "primitivas": 2008,
- "segundos": 0.056,
+ "bytes": 1812820,
+ "triangulos": 27652,
+ "primitivas": 2015,
+ "segundos": 0.073,
  "glb_valido": true,
  "cotas": {
   "0": {

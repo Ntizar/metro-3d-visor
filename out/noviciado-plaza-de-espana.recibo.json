@@ -51,9 +51,9 @@
  "cuarentena": [],
  "id": "noviciado-plaza-de-espana",
  "estacion": "Noviciado + Plaza de España",
- "bytes": 2714840,
- "triangulos": 46320,
- "segundos": 0.089,
+ "bytes": 2730948,
+ "triangulos": 46560,
+ "segundos": 0.096,
  "glb_valido": true,
  "entregable": true,
  "fallos": []
