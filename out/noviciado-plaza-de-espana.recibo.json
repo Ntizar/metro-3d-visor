@@ -1,0 +1,60 @@
+{
+ "estaciones": [
+  {
+   "id": "noviciado",
+   "nombre": "Noviciado",
+   "andenes": 2,
+   "cuarentena": [],
+   "avisos": [],
+   "elementos_osm": {
+    "boca": 1,
+    "escalera_fija": 5,
+    "pasillo": 1,
+    "edificio": 128
+   },
+   "desplazamiento_m": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "plaza-de-espana",
+   "nombre": "Plaza de España",
+   "andenes": 4,
+   "cuarentena": [],
+   "avisos": [],
+   "elementos_osm": {
+    "escalera_fija": 2,
+    "pasillo": 1,
+    "edificio": 74
+   },
+   "desplazamiento_m": [
+    -256.7,
+    121.4
+   ]
+  }
+ ],
+ "pasillos": [
+  {
+   "de": "Noviciado",
+   "osm": "way/806013285",
+   "largo_m": 258.8,
+   "layer": "-5",
+   "une": [
+    [
+     "Plaza de España",
+     42.5
+    ]
+   ]
+  }
+ ],
+ "cuarentena": [],
+ "id": "noviciado-plaza-de-espana",
+ "estacion": "Noviciado + Plaza de España",
+ "bytes": 2714840,
+ "triangulos": 46320,
+ "segundos": 0.089,
+ "glb_valido": true,
+ "entregable": true,
+ "fallos": []
+}

@@ -1,0 +1,55 @@
+{
+ "estacion": "Cuatro Caminos",
+ "id": "cuatro-caminos",
+ "glb": "out/cuatro-caminos.glb",
+ "bytes": 1808020,
+ "triangulos": 27568,
+ "primitivas": 2008,
+ "segundos": 0.056,
+ "glb_valido": true,
+ "cotas": {
+  "0": {
+   "cota_m": 0,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "calle"
+   ]
+  },
+  "-1": {
+   "cota_m": -10,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "vestibulo"
+   ]
+  },
+  "-2": {
+   "cota_m": -20,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "anden"
+   ]
+  },
+  "-3": {
+   "cota_m": -45,
+   "fuente": "documentada: El Español 2025-04-29 y madridmetro.org: el anden de L6 esta a 45 m; los 49 m que cita Wikipedia son el tunel hacia Guzman el Bueno, no el anden",
+   "tipos": [
+    "anden"
+   ]
+  }
+ },
+ "cotas_estimadas": true,
+ "envolvente_m": [
+  168.6,
+  226.3
+ ],
+ "cuarentena": [],
+ "avisos": [],
+ "elementos_osm": {
+  "boca": 6,
+  "edificio": 107
+ },
+ "elementos_esquematicos": false,
+ "andenes_dibujados": 6,
+ "fallos": [],
+ "entregable": true
+}

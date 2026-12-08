@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MetroMadrid3D — visor</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #14161a; color: #e8e6e1;
+    font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; }
+  #app { display: grid; grid-template-columns: 300px 1fr; height: 100%; }
+  #panel { padding: 18px; border-right: 1px solid #2a2e35; overflow-y: auto; }
+  h1 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: #9aa2ad;
+    margin: 0 0 14px; font-weight: 600; }
+  select { width: 100%; padding: 8px; background: #1d2026; color: #e8e6e1;
+    border: 1px solid #2a2e35; border-radius: 6px; font-size: 13px; }
+  .kpi { display: flex; justify-content: space-between; font-size: 12px; padding: 4px 0;
+    border-bottom: 1px dotted #2a2e35; }
+  .kpi b { font-variant-numeric: tabular-nums; }
+  .ni { display: flex; justify-content: space-between; gap: 8px; font-size: 12px;
+    padding: 5px 0; border-bottom: 1px solid #22262c; }
+  .ni .n { color: #9aa2ad; }
+  .ni .c { font-variant-numeric: tabular-nums; }
+  .est { color: #e0a33a; }
+  .doc { color: #57b884; }
+  .legend { margin-top: 16px; font-size: 11px; color: #7c848f; line-height: 1.6; }
+  #vistas { display: flex; gap: 6px; margin-top: 10px; }
+  #vistas button { flex: 1; padding: 7px 4px; font-size: 11px; cursor: pointer;
+    background: #1d2026; color: #9aa2ad; border: 1px solid #2a2e35; border-radius: 6px; }
+  #vistas button.on { background: #2b3b4d; color: #e8e6e1; border-color: #3d5a78; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px;
+    margin-right: 6px; vertical-align: -1px; }
+  #ver { display: block; width: 100%; height: 100%; }
+  #wrap { position: relative; height: 100%; min-width: 0; }
+  #hint { position: absolute; bottom: 10px; left: 12px; font-size: 11px; color: #6b737d; }
+  #err { position: absolute; top: 10px; left: 12px; color: #e06c6c; font-size: 12px;
+    white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="panel">
+    <h1>MetroMadrid3D</h1>
+    <select id="sel"></select>
+    <div id="vistas">
+      <button data-vista="perspectiva" class="on">Perspectiva</button>
+      <button data-vista="planta">Planta</button>
+      <button data-vista="alzado">Alzado</button>
+    </div>
+    <div id="datos" style="margin-top:14px"></div>
+    <div class="legend">
+      <span class="sw" style="background:#8c9199"></span>andén lateral<br>
+      <span class="sw" style="background:#9e8c80"></span>andén central<br>
+      <span class="sw" style="background:#bfb89e"></span>vestíbulo<br>
+      <span class="sw" style="background:#e69933"></span>acceso / boca<br>
+      <span class="sw" style="background:#4d9eb8"></span>escalera del recorrido (peldaños)<br>
+      <span class="sw" style="background:#808088"></span>descansillo / suelo de paso<br>
+      <span class="sw" style="background:#4d525c"></span>tornos<br>
+      <span class="sw" style="background:#59c78c"></span>escalera mecánica<br>
+      <span class="sw" style="background:#d95959"></span>ascensor<br>
+      <span class="sw" style="background:#b8bcc7"></span>vía (dos carriles)<br>
+      <span class="sw" style="background:#ccd0d6"></span><b>tren parado en el andén</b><br>
+      <span class="sw" style="background:#736c80"></span>pasillo entre estaciones<br>
+      <span class="sw" style="background:#616168"></span>túnel<br><br>
+      <b>Recorrido:</b> boca → escalera → vestíbulo → tornos → escalera → andén → tren.<br>
+      La <b>posición</b> de las escaleras de ruta es asunción de proyecto (el dato abierto
+      no la trae); su <b>geometría</b> es real (huella 0,30 / contrahuella 0,175, CTE).<br><br>
+      Escala real en metros. Y = 0 es la calle. Las cotas marcadas
+      <span class="est">naranja</span> son <b>estimadas</b>;
+      <span class="doc">verde</span>, documentadas.
+    </div>
+  </aside>
+  <div id="wrap">
+    <canvas id="ver"></canvas>
+    <div id="hint">Arrastrar: girar · rueda: zoom · botón derecho: desplazar</div>
+    <div id="err"></div>
+  </div>
+</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const ESTACIONES = [
+  { id: 'cuatro-caminos', nombre: '1 · Cuatro Caminos' },
+  { id: 'noviciado-plaza-de-espana', nombre: '2 · Noviciado + Plaza de España (complejo)' },
+  { id: 'nuevos-ministerios', nombre: '3 · Nuevos Ministerios (+ Cercanías)' },
+  { id: 'noviciado', nombre: 'Noviciado (suelta)' },
+];
+
+const canvas = document.getElementById('ver');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const escena = new THREE.Scene();
+escena.background = new THREE.Color(0x14161a);
+escena.fog = new THREE.Fog(0x14161a, 1800, 4200);
+const camara = new THREE.PerspectiveCamera(45, 1, 1, 6000);
+camara.position.set(320, 380, 520);
+
+const controles = new OrbitControls(camara, canvas);
+controles.enableDamping = true;
+controles.target.set(0, -20, 0);
+
+escena.add(new THREE.HemisphereLight(0xffffff, 0x334, 1.6));
+const sol = new THREE.DirectionalLight(0xffffff, 1.1);
+sol.position.set(400, 700, 300);
+escena.add(sol);
+
+// suelo a cota de calle
+const suelo = new THREE.GridHelper(2400, 48, 0x2c3138, 0x22262c);
+suelo.position.y = 0;
+escena.add(suelo);
+
+let actual = null;
+let cajaActual = null;
+function limpiar() {
+  if (actual) { escena.remove(actual); actual = null; }
+}
+
+const DIR_PERSPECTIVA = new THREE.Vector3(0.55, 0.5, 0.67).normalize();
+let vista = 'perspectiva';
+
+function cajaDeEstacion(obj) {
+  // Encuadra la estacion, no el contexto: tuneles, manzanas y calle dejarian la estacion
+  // diminuta (420 m de plano de calle frente a 100 m de recinto).
+  const IGNORA = ['tunel', 'edificio', 'calle', 'pasillo'];
+  const caja = new THREE.Box3();
+  let hay = false;
+  const tmp = new THREE.Box3();
+  obj.traverse(o => {
+    if (!o.isMesh) return;
+    const n = o.name || '';
+    if (IGNORA.some(p => n.startsWith(p))) return;
+    tmp.setFromObject(o);
+    caja.union(tmp); hay = true;
+  });
+  return hay ? caja : new THREE.Box3().setFromObject(obj);
+}
+
+function encuadrar() {
+  if (!cajaActual) return;
+  const centro = cajaActual.getCenter(new THREE.Vector3());
+  const tam = cajaActual.getSize(new THREE.Vector3());
+  const maxDim = Math.max(tam.x, tam.y, tam.z);
+  const fovV = THREE.MathUtils.degToRad(camara.fov);
+  const fovH = 2 * Math.atan(Math.tan(fovV / 2) * camara.aspect);
+  const dist = (maxDim / 2) / Math.tan(Math.min(fovV, fovH) / 2) * 1.15;
+  controles.target.copy(centro);
+  let dir;
+  if (vista === 'planta') dir = new THREE.Vector3(0.001, 1, 0.001).normalize();
+  else if (vista === 'alzado') dir = new THREE.Vector3(1, 0.02, 0.001).normalize();
+  else dir = DIR_PERSPECTIVA.clone();
+  camara.position.copy(centro).add(dir.multiplyScalar(dist));
+  controles.update();
+}
+
+function fijarVista(v) {
+  vista = v;
+  document.querySelectorAll('[data-vista]').forEach(b =>
+    b.classList.toggle('on', b.dataset.vista === v));
+  encuadrar();
+}
+
+async function cargar(id) {
+  limpiar();
+  document.getElementById('err').textContent = '';
+  const loader = new GLTFLoader();
+  try {
+    const gltf = await loader.loadAsync(`out/${id}.glb`);
+    actual = gltf.scene;
+    actual.traverse(o => {
+      if (!o.isMesh) return;
+      o.material.side = THREE.DoubleSide;
+      const n = o.name || '';
+      if (n.startsWith('edificio') || n.startsWith('calle')) {
+        // Contexto en fantasma: si es opaco tapa la estacion, que esta bajo tierra.
+        o.material.transparent = true;
+        o.material.opacity = n.startsWith('calle') ? 0.10 : 0.18;
+        o.material.depthWrite = false;
+      }
+    });
+    escena.add(actual);
+    cajaActual = cajaDeEstacion(actual);
+    encuadrar();
+    renderer.render(escena, camara);   // frame explicito: no depender del bucle (headless)
+    await pintarPanel(id);
+    document.title = JSON.stringify({
+      size: cajaActual.getSize(new THREE.Vector3()).toArray().map(v => +v.toFixed(1)),
+      canvas: [canvas.clientWidth, canvas.clientHeight], vista,
+      dist: +camara.position.distanceTo(controles.target).toFixed(1),
+    });
+  } catch (e) {
+    document.getElementById('err').textContent = 'No se pudo cargar el GLB: ' + e.message;
+  }
+}
+
+async function pintarPanel(id) {
+  const el = document.getElementById('datos');
+  let r;
+  try { r = await (await fetch(`out/${id}.recibo.json`)).json(); }
+  catch { el.textContent = 'Sin recibo'; return; }
+  const niveles = Object.entries(r.cotas || {}).sort((a, b) => b[0] - a[0]);
+  const env = r.envolvente_m ? `${r.envolvente_m.join(' × ')} m` : '—';
+  const complejos = (r.estaciones || []).map(e => `
+    <div class="kpi"><span>${e.nombre}</span><b>${e.andenes} andenes</b></div>`).join('');
+  const pasillos = (r.pasillos || []).map(p => `
+    <div class="kpi"><span>pasillo → ${(p.une[0] || [])[0] || '?'}</span><b>${p.largo_m} m</b></div>`).join('');
+  el.innerHTML = `
+    <div class="kpi"><span>Envolvente</span><b>${env}</b></div>
+    <div class="kpi"><span>Triángulos</span><b>${r.triangulos}</b></div>
+    <div class="kpi"><span>Fichero</span><b>${(r.bytes / 1024).toFixed(0)} KB</b></div>
+    <div class="kpi"><span>Entregable</span><b style="color:${r.entregable ? '#57b884' : '#e06c6c'}">${r.entregable ? 'sí' : 'no'}</b></div>
+    ${complejos ? '<h1 style="margin:18px 0 6px">Complejo</h1>' + complejos + pasillos : ''}
+    <h1 style="margin:18px 0 6px">Niveles y cota</h1>
+    ${niveles.map(([n, v]) => `
+      <div class="ni">
+        <span class="n">nivel ${n}</span>
+        <span class="c ${v.fuente.startsWith('estimada') ? 'est' : 'doc'}">${v.cota_m} m</span>
+      </div>`).join('')}
+    ${r.cuarentena && r.cuarentena.length ? `
+      <h1 style="margin:18px 0 6px;color:#e06c6c">En cuarentena</h1>
+      ${r.cuarentena.map(c => `
+        <div class="ni">
+          <span class="n">L${c.linea} nivel ${c.nivel}</span>
+          <span class="c" style="color:#e06c6c">${c.dist_acceso_m} m de una boca</span>
+        </div>`).join('')}
+      <div class="legend">Dato sospechoso: no se dibuja. Se revisa antes de dar la estación por buena.</div>
+    ` : ''}
+    <div class="legend">${niveles.find(([n, v]) => !v.fuente.startsWith('estimada'))?.[1].fuente
+      || 'Todas las cotas son estimadas: sin ancla documentada para esta estación.'}</div>
+  `;
+}
+
+const sel = document.getElementById('sel');
+ESTACIONES.forEach(e => {
+  const o = document.createElement('option');
+  o.value = e.id; o.textContent = e.nombre; sel.appendChild(o);
+});
+sel.addEventListener('change', () => cargar(sel.value));
+document.querySelectorAll('[data-vista]').forEach(b =>
+  b.addEventListener('click', () => fijarVista(b.dataset.vista)));
+
+function resize() {
+  const w = canvas.clientWidth || canvas.parentElement.clientWidth;
+  const h = canvas.clientHeight || canvas.parentElement.clientHeight;
+  if (!w || !h) return;
+  renderer.setSize(w, h, false);
+  camara.aspect = w / h; camara.updateProjectionMatrix();
+  encuadrar();
+  renderer.render(escena, camara);
+}
+new ResizeObserver(resize).observe(canvas);
+resize();
+
+renderer.setAnimationLoop(() => { controles.update(); renderer.render(escena, camara); });
+
+const pedida = new URLSearchParams(location.search).get('est');
+sel.value = ESTACIONES.some(e => e.id === pedida) ? pedida : ESTACIONES[0].id;
+const vistaPedida = new URLSearchParams(location.search).get('vista');
+if (['planta', 'alzado', 'perspectiva'].includes(vistaPedida)) {
+  vista = vistaPedida;
+  document.querySelectorAll('[data-vista]').forEach(b =>
+    b.classList.toggle('on', b.dataset.vista === vistaPedida));
+}
+cargar(sel.value);
+window.__listo = false;
+setTimeout(() => { window.__listo = true; }, 1500);
+</script>
+</body>
+</html>

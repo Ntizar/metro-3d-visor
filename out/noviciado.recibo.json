@@ -1,0 +1,57 @@
+{
+ "estacion": "Noviciado",
+ "id": "noviciado",
+ "glb": "out/noviciado.glb",
+ "bytes": 712312,
+ "triangulos": 12432,
+ "primitivas": 663,
+ "segundos": 0.022,
+ "glb_valido": true,
+ "cotas": {
+  "0": {
+   "cota_m": 0,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "calle"
+   ]
+  },
+  "-1": {
+   "cota_m": -10,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "vestibulo"
+   ]
+  },
+  "-2": {
+   "cota_m": -20,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "anden"
+   ]
+  },
+  "-5": {
+   "cota_m": -50,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "correspondencia"
+   ]
+  }
+ },
+ "cotas_estimadas": true,
+ "envolvente_m": [
+  343.2,
+  207.2
+ ],
+ "cuarentena": [],
+ "avisos": [],
+ "elementos_osm": {
+  "boca": 1,
+  "escalera_fija": 5,
+  "pasillo": 1,
+  "edificio": 128
+ },
+ "elementos_esquematicos": false,
+ "andenes_dibujados": 2,
+ "fallos": [],
+ "entregable": true
+}

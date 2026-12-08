@@ -1,0 +1,6229 @@
+{
+ "nombre": "MetroMadrid3D - catalogo de estaciones",
+ "version": "0.2.0",
+ "actualizado": "2026-12-08",
+ "unidades": {
+  "longitud": "metro (1 unidad glTF = 1 m)",
+  "ejes": "Y = arriba; X = este; Z = sur",
+  "origen": "el punto WGS84 de cada estacion (campo origen_wgs84)",
+  "cota": "Y = 0 es la calle en el origen; negativo hacia abajo"
+ },
+ "aviso_medidas": "Las cotas marcadas como estimadas NO son nivelaciones. Donde hay fuente documentada, la ficha lo dice. Los anchos de tunel son asuncion de proyecto: el dato abierto da traza, no seccion.",
+ "licencia": {
+  "datos": "CRTM - https://www.crtm.es/licencia-de-uso (atribucion obligatoria)",
+  "codigo": "MIT",
+  "croquis": "No se usan: solo contraste. El catalogo no deriva de Albert Guillaumes."
+ },
+ "recuento": {
+  "estaciones": 242,
+  "entregables": 242,
+  "con_elementos_osm": 1,
+  "bytes_total": 95192596,
+  "triangulos_total": 1380204
+ },
+ "estaciones": [
+  {
+   "id": "abrantes",
+   "nombre": "Abrantes",
+   "glb": "out/abrantes.glb",
+   "bytes": 219468,
+   "triangulos": 3180,
+   "lineas": [
+    "11"
+   ],
+   "origen_wgs84": [
+    -3.7279,
+    40.380834
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "acacias",
+   "nombre": "Acacias",
+   "glb": "out/acacias.glb",
+   "bytes": 1714880,
+   "triangulos": 24768,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.706641,
+    40.403872
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-5": -50
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "aeropuerto-t-4",
+   "nombre": "Aeropuerto T-4",
+   "glb": "out/aeropuerto-t-4.glb",
+   "bytes": 15232,
+   "triangulos": 216,
+   "lineas": [
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.593246,
+    40.491767
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "aeropuerto-t1-t2-t3",
+   "nombre": "Aeropuerto T1-t2-t3",
+   "glb": "out/aeropuerto-t1-t2-t3.glb",
+   "bytes": 409712,
+   "triangulos": 5940,
+   "lineas": [
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.569538,
+    40.468644
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alameda-de-osuna",
+   "nombre": "Alameda de Osuna",
+   "glb": "out/alameda-de-osuna.glb",
+   "bytes": 40652,
+   "triangulos": 588,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.587521,
+    40.457789
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alcorcon-central",
+   "nombre": "Alcorcon Central",
+   "glb": "out/alcorcon-central.glb",
+   "bytes": 69984,
+   "triangulos": 1020,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.831779,
+    40.350084
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alfonso-xiii",
+   "nombre": "Alfonso Xiii",
+   "glb": "out/alfonso-xiii.glb",
+   "bytes": 490640,
+   "triangulos": 7116,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.667906,
+    40.448248
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "almendrales",
+   "nombre": "Almendrales",
+   "glb": "out/almendrales.glb",
+   "bytes": 20852,
+   "triangulos": 300,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.697881,
+    40.384093
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alonso-cano",
+   "nombre": "Alonso Cano",
+   "glb": "out/alonso-cano.glb",
+   "bytes": 442732,
+   "triangulos": 6420,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.699246,
+    40.438375
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alonso-de-mendoza",
+   "nombre": "Alonso de Mendoza",
+   "glb": "out/alonso-de-mendoza.glb",
+   "bytes": 346764,
+   "triangulos": 5028,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.736637,
+    40.300814
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alonso-martinez",
+   "nombre": "Alonso Martinez",
+   "glb": "out/alonso-martinez.glb",
+   "bytes": 1475708,
+   "triangulos": 21288,
+   "lineas": [
+    "10",
+    "4",
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.695798,
+    40.428176
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30,
+    "-4": -42
+   },
+   "cotas_estimadas": true,
+   "andenes": 6,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alsacia",
+   "nombre": "Alsacia",
+   "glb": "out/alsacia.glb",
+   "bytes": 71052,
+   "triangulos": 1032,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.623506,
+    40.418293
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alto-de-extremadura",
+   "nombre": "Alto de Extremadura",
+   "glb": "out/alto-de-extremadura.glb",
+   "bytes": 164552,
+   "triangulos": 2388,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.738936,
+    40.409926
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alto-del-arenal",
+   "nombre": "Alto del Arenal",
+   "glb": "out/alto-del-arenal.glb",
+   "bytes": 363752,
+   "triangulos": 5280,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.645217,
+    40.389771
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "aluche",
+   "nombre": "Aluche",
+   "glb": "out/aluche.glb",
+   "bytes": 319404,
+   "triangulos": 4608,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.760804,
+    40.385629
+   ],
+   "niveles": {
+    "1": 8.0,
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "alvarado",
+   "nombre": "Alvarado",
+   "glb": "out/alvarado.glb",
+   "bytes": 184520,
+   "triangulos": 2688,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.703314,
+    40.450332
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "anton-martin",
+   "nombre": "Anton Martin",
+   "glb": "out/anton-martin.glb",
+   "bytes": 265068,
+   "triangulos": 3864,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.699373,
+    40.412464
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "antonio-machado",
+   "nombre": "Antonio Machado",
+   "glb": "out/antonio-machado.glb",
+   "bytes": 767724,
+   "triangulos": 11100,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.717695,
+    40.470218
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "arganda-del-rey",
+   "nombre": "Arganda del Rey",
+   "glb": "out/arganda-del-rey.glb",
+   "bytes": 260700,
+   "triangulos": 3756,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.447519,
+    40.303669
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "arganzuela-planetario",
+   "nombre": "Arganzuela-planetario",
+   "glb": "out/arganzuela-planetario.glb",
+   "bytes": 343292,
+   "triangulos": 4956,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.68864,
+    40.393103
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "arguelles",
+   "nombre": "Argüelles",
+   "glb": "out/arguelles.glb",
+   "bytes": 614332,
+   "triangulos": 8904,
+   "lineas": [
+    "3",
+    "4",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.715959,
+    40.430597
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 6,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "arroyo-culebro",
+   "nombre": "Arroyo Culebro",
+   "glb": "out/arroyo-culebro.glb",
+   "bytes": 81932,
+   "triangulos": 1188,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.756823,
+    40.288742
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "arroyofresno",
+   "nombre": "Arroyofresno",
+   "glb": "out/arroyofresno.glb",
+   "bytes": 532708,
+   "triangulos": 7728,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.726035,
+    40.490898
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "artilleros",
+   "nombre": "Artilleros",
+   "glb": "out/artilleros.glb",
+   "bytes": 71996,
+   "triangulos": 1044,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.641812,
+    40.405224
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "arturo-soria",
+   "nombre": "Arturo Soria",
+   "glb": "out/arturo-soria.glb",
+   "bytes": 75824,
+   "triangulos": 1104,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.656181,
+    40.455832
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ascao",
+   "nombre": "Ascao",
+   "glb": "out/ascao.glb",
+   "bytes": 130616,
+   "triangulos": 1896,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.641056,
+    40.430205
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "atocha",
+   "nombre": "Atocha",
+   "glb": "out/atocha.glb",
+   "bytes": 76628,
+   "triangulos": 1116,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.689378,
+    40.406587
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "avenida-de-america",
+   "nombre": "Avenida de America",
+   "glb": "out/avenida-de-america.glb",
+   "bytes": 2738644,
+   "triangulos": 39372,
+   "lineas": [
+    "4",
+    "6",
+    "7",
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.676555,
+    40.438035
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30,
+    "-4": -42
+   },
+   "cotas_estimadas": true,
+   "andenes": 10,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "avenida-de-guadalajara",
+   "nombre": "Avenida de Guadalajara",
+   "glb": "out/avenida-de-guadalajara.glb",
+   "bytes": 16036,
+   "triangulos": 228,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.612065,
+    40.422394
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "avenida-de-la-ilustracion",
+   "nombre": "Avenida de la Ilustracion",
+   "glb": "out/avenida-de-la-ilustracion.glb",
+   "bytes": 579796,
+   "triangulos": 8388,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.718398,
+    40.480103
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "avenida-de-la-paz",
+   "nombre": "Avenida de la Paz",
+   "glb": "out/avenida-de-la-paz.glb",
+   "bytes": 392492,
+   "triangulos": 5700,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.661182,
+    40.453543
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "aviacion-espanola",
+   "nombre": "Aviacion Española",
+   "glb": "out/aviacion-espanola.glb",
+   "bytes": 173028,
+   "triangulos": 2508,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.783923,
+    40.383639
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "bambu",
+   "nombre": "Bambu",
+   "glb": "out/bambu.glb",
+   "bytes": 52948,
+   "triangulos": 768,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.676367,
+    40.476815
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "banco-de-espana",
+   "nombre": "Banco de España",
+   "glb": "out/banco-de-espana.glb",
+   "bytes": 236464,
+   "triangulos": 3444,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.694965,
+    40.41922
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "barajas",
+   "nombre": "Barajas",
+   "glb": "out/barajas.glb",
+   "bytes": 147896,
+   "triangulos": 2148,
+   "lineas": [
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.582528,
+    40.475774
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "barrio-de-la-concepcion",
+   "nombre": "Barrio de la Concepcion",
+   "glb": "out/barrio-de-la-concepcion.glb",
+   "bytes": 1027008,
+   "triangulos": 14832,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.652004,
+    40.439099
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "barrio-del-pilar",
+   "nombre": "Barrio del Pilar",
+   "glb": "out/barrio-del-pilar.glb",
+   "bytes": 92316,
+   "triangulos": 1344,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.703165,
+    40.476889
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "barrio-del-puerto",
+   "nombre": "Barrio del Puerto",
+   "glb": "out/barrio-del-puerto.glb",
+   "bytes": 36516,
+   "triangulos": 528,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.569189,
+    40.422497
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "batan",
+   "nombre": "Batan",
+   "glb": "out/batan.glb",
+   "bytes": 70296,
+   "triangulos": 1020,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.75311,
+    40.40786
+   ],
+   "niveles": {
+    "0": 0,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "baunatal",
+   "nombre": "Baunatal",
+   "glb": "out/baunatal.glb",
+   "bytes": 32356,
+   "triangulos": 468,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.635126,
+    40.554423
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "begona",
+   "nombre": "Begoña",
+   "glb": "out/begona.glb",
+   "bytes": 216560,
+   "triangulos": 3132,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.68585,
+    40.480413
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "bilbao",
+   "nombre": "Bilbao",
+   "glb": "out/bilbao.glb",
+   "bytes": 636788,
+   "triangulos": 9240,
+   "lineas": [
+    "1",
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.70166,
+    40.428953
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "buenos-aires",
+   "nombre": "Buenos Aires",
+   "glb": "out/buenos-aires.glb",
+   "bytes": 444904,
+   "triangulos": 6468,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.653906,
+    40.391563
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "callao",
+   "nombre": "Callao",
+   "glb": "out/callao.glb",
+   "bytes": 583892,
+   "triangulos": 8472,
+   "lineas": [
+    "3",
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.705663,
+    40.42011
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "campamento",
+   "nombre": "Campamento",
+   "glb": "out/campamento.glb",
+   "bytes": 302656,
+   "triangulos": 4404,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.768128,
+    40.394808
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 3,
+   "en_cuarentena": [],
+   "avisos": [
+    {
+     "id": "4_102_209",
+     "linea": 5,
+     "dist_acceso_m": 233.0,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    },
+    {
+     "id": "4_102_210",
+     "linea": 5,
+     "dist_acceso_m": 225.9,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    },
+    {
+     "id": "4_102_211",
+     "linea": 5,
+     "dist_acceso_m": 229.4,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    }
+   ],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "canal",
+   "nombre": "Canal",
+   "glb": "out/canal.glb",
+   "bytes": 281896,
+   "triangulos": 4092,
+   "lineas": [
+    "2",
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.704612,
+    40.438558
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "canillas",
+   "nombre": "Canillas",
+   "glb": "out/canillas.glb",
+   "bytes": 613988,
+   "triangulos": 8904,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.635595,
+    40.463811
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "canillejas",
+   "nombre": "Canillejas",
+   "glb": "out/canillejas.glb",
+   "bytes": 684260,
+   "triangulos": 9948,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.60816,
+    40.449421
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "carabanchel-alto",
+   "nombre": "Carabanchel Alto",
+   "glb": "out/carabanchel-alto.glb",
+   "bytes": 82036,
+   "triangulos": 1188,
+   "lineas": [
+    "11"
+   ],
+   "origen_wgs84": [
+    -3.751906,
+    40.372002
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "carabanchel",
+   "nombre": "Carabanchel",
+   "glb": "out/carabanchel.glb",
+   "bytes": 1892836,
+   "triangulos": 27336,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.744871,
+    40.387827
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "carpetana",
+   "nombre": "Carpetana",
+   "glb": "out/carpetana.glb",
+   "bytes": 224708,
+   "triangulos": 3264,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.740994,
+    40.392702
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "cartagena",
+   "nombre": "Cartagena",
+   "glb": "out/cartagena.glb",
+   "bytes": 1362364,
+   "triangulos": 19668,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.672152,
+    40.439338
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "casa-de-campo",
+   "nombre": "Casa de Campo",
+   "glb": "out/casa-de-campo.glb",
+   "bytes": 239956,
+   "triangulos": 3480,
+   "lineas": [
+    "10",
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.761013,
+    40.403225
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "casa-del-reloj",
+   "nombre": "Casa del Reloj",
+   "glb": "out/casa-del-reloj.glb",
+   "bytes": 277152,
+   "triangulos": 4020,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.759425,
+    40.326603
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "chamartin",
+   "nombre": "Chamartin",
+   "glb": "out/chamartin.glb",
+   "bytes": 374864,
+   "triangulos": 5424,
+   "lineas": [
+    "1",
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.68259,
+    40.472065
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-3": -30,
+    "-4": -42
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "chueca",
+   "nombre": "Chueca",
+   "glb": "out/chueca.glb",
+   "bytes": 225476,
+   "triangulos": 3276,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.697617,
+    40.422933
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ciudad-de-los-angeles",
+   "nombre": "Ciudad de los Angeles",
+   "glb": "out/ciudad-de-los-angeles.glb",
+   "bytes": 16772,
+   "triangulos": 240,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.693626,
+    40.359585
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ciudad-lineal",
+   "nombre": "Ciudad Lineal",
+   "glb": "out/ciudad-lineal.glb",
+   "bytes": 1221748,
+   "triangulos": 17664,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.638158,
+    40.438048
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ciudad-universitaria",
+   "nombre": "Ciudad Universitaria",
+   "glb": "out/ciudad-universitaria.glb",
+   "bytes": 343728,
+   "triangulos": 4992,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.726785,
+    40.443565
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "colombia",
+   "nombre": "Colombia",
+   "glb": "out/colombia.glb",
+   "bytes": 200808,
+   "triangulos": 2916,
+   "lineas": [
+    "8",
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.676882,
+    40.456914
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "colon",
+   "nombre": "Colon",
+   "glb": "out/colon.glb",
+   "bytes": 339052,
+   "triangulos": 4920,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.691007,
+    40.425419
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "colonia-jardin",
+   "nombre": "Colonia Jardin",
+   "glb": "out/colonia-jardin.glb",
+   "bytes": 261552,
+   "triangulos": 3792,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.774616,
+    40.396975
+   ],
+   "niveles": {
+    "0": 0,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "concha-espina",
+   "nombre": "Concha Espina",
+   "glb": "out/concha-espina.glb",
+   "bytes": 49644,
+   "triangulos": 720,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.67738,
+    40.451448
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "conde-de-casal",
+   "nombre": "Conde de Casal",
+   "glb": "out/conde-de-casal.glb",
+   "bytes": 258452,
+   "triangulos": 3756,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.670408,
+    40.406968
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "congosto",
+   "nombre": "Congosto",
+   "glb": "out/congosto.glb",
+   "bytes": 28908,
+   "triangulos": 420,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.618841,
+    40.372382
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "conservatorio",
+   "nombre": "Conservatorio",
+   "glb": "out/conservatorio.glb",
+   "bytes": 222752,
+   "triangulos": 3228,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.745761,
+    40.293244
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "coslada-central",
+   "nombre": "Coslada Central",
+   "glb": "out/coslada-central.glb",
+   "bytes": 47108,
+   "triangulos": 684,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.561192,
+    40.423736
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "cruz-del-rayo",
+   "nombre": "Cruz del Rayo",
+   "glb": "out/cruz-del-rayo.glb",
+   "bytes": 47100,
+   "triangulos": 684,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.678214,
+    40.444266
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "cuatro-caminos",
+   "nombre": "Cuatro Caminos",
+   "glb": "out/cuatro-caminos.glb",
+   "bytes": 643676,
+   "triangulos": 9312,
+   "lineas": [
+    "1",
+    "2",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.703922,
+    40.446974
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -49
+   },
+   "cotas_estimadas": true,
+   "andenes": 6,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "cuatro-vientos",
+   "nombre": "Cuatro Vientos",
+   "glb": "out/cuatro-vientos.glb",
+   "bytes": 245824,
+   "triangulos": 3564,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.791515,
+    40.377707
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "cuzco",
+   "nombre": "Cuzco",
+   "glb": "out/cuzco.glb",
+   "bytes": 69604,
+   "triangulos": 1008,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.689851,
+    40.458421
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "delicias",
+   "nombre": "Delicias",
+   "glb": "out/delicias.glb",
+   "bytes": 174652,
+   "triangulos": 2544,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.6942,
+    40.399905
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "diego-de-leon",
+   "nombre": "Diego de Leon",
+   "glb": "out/diego-de-leon.glb",
+   "bytes": 506832,
+   "triangulos": 7356,
+   "lineas": [
+    "5",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.674051,
+    40.433327
+   ],
+   "niveles": {
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "duque-de-pastrana",
+   "nombre": "Duque de Pastrana",
+   "glb": "out/duque-de-pastrana.glb",
+   "bytes": 110016,
+   "triangulos": 1596,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.679171,
+    40.467626
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "el-bercial",
+   "nombre": "El Bercial",
+   "glb": "out/el-bercial.glb",
+   "bytes": 247424,
+   "triangulos": 3576,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.729633,
+    40.329072
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "el-capricho",
+   "nombre": "El Capricho",
+   "glb": "out/el-capricho.glb",
+   "bytes": 62744,
+   "triangulos": 912,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.594012,
+    40.453468
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "el-carmen",
+   "nombre": "El Carmen",
+   "glb": "out/el-carmen.glb",
+   "bytes": 150052,
+   "triangulos": 2184,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.657573,
+    40.431893
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "el-carrascal",
+   "nombre": "El Carrascal",
+   "glb": "out/el-carrascal.glb",
+   "bytes": 173808,
+   "triangulos": 2520,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.740185,
+    40.336638
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "el-casar",
+   "nombre": "El Casar",
+   "glb": "out/el-casar.glb",
+   "bytes": 310436,
+   "triangulos": 4500,
+   "lineas": [
+    "12",
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.709678,
+    40.31859
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "embajadores",
+   "nombre": "Embajadores",
+   "glb": "out/embajadores.glb",
+   "bytes": 452808,
+   "triangulos": 6600,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.702681,
+    40.405127
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30,
+    "-5": -50
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "empalme",
+   "nombre": "Empalme",
+   "glb": "out/empalme.glb",
+   "bytes": 123248,
+   "triangulos": 1776,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.765348,
+    40.390573
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [
+    {
+     "id": "4_101_207",
+     "linea": 5,
+     "dist_acceso_m": 198.2,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    },
+    {
+     "id": "4_101_208",
+     "linea": 5,
+     "dist_acceso_m": 194.4,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    }
+   ],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "esperanza",
+   "nombre": "Esperanza",
+   "glb": "out/esperanza.glb",
+   "bytes": 519636,
+   "triangulos": 7536,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.645817,
+    40.459447
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "estacion-del-arte",
+   "nombre": "Estacion del Arte",
+   "glb": "out/estacion-del-arte.glb",
+   "bytes": 754480,
+   "triangulos": 10920,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.692487,
+    40.408852
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "estadio-metropolitano",
+   "nombre": "Estadio Metropolitano",
+   "glb": "out/estadio-metropolitano.glb",
+   "bytes": 80068,
+   "triangulos": 1164,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.600168,
+    40.433396
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "estrecho",
+   "nombre": "Estrecho",
+   "glb": "out/estrecho.glb",
+   "bytes": 112576,
+   "triangulos": 1644,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.703023,
+    40.454288
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "estrella",
+   "nombre": "Estrella",
+   "glb": "out/estrella.glb",
+   "bytes": 228116,
+   "triangulos": 3312,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.661785,
+    40.411472
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "eugenia-de-montijo",
+   "nombre": "Eugenia de Montijo",
+   "glb": "out/eugenia-de-montijo.glb",
+   "bytes": 1007372,
+   "triangulos": 14496,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.751211,
+    40.384386
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "feria-de-madrid",
+   "nombre": "Feria de Madrid",
+   "glb": "out/feria-de-madrid.glb",
+   "bytes": 1047532,
+   "triangulos": 15132,
+   "lineas": [
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.616205,
+    40.463893
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "francos-rodriguez",
+   "nombre": "Francos Rodriguez",
+   "glb": "out/francos-rodriguez.glb",
+   "bytes": 307216,
+   "triangulos": 4464,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.712387,
+    40.456482
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "fuencarral",
+   "nombre": "Fuencarral",
+   "glb": "out/fuencarral.glb",
+   "bytes": 258796,
+   "triangulos": 3756,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.692831,
+    40.495085
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "fuenlabrada-central",
+   "nombre": "Fuenlabrada Central",
+   "glb": "out/fuenlabrada-central.glb",
+   "bytes": 266892,
+   "triangulos": 3864,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.798907,
+    40.282676
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "garcia-noblejas",
+   "nombre": "Garcia Noblejas",
+   "glb": "out/garcia-noblejas.glb",
+   "bytes": 405024,
+   "triangulos": 5880,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.6333,
+    40.428423
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "getafe-central",
+   "nombre": "Getafe Central",
+   "glb": "out/getafe-central.glb",
+   "bytes": 385756,
+   "triangulos": 5592,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.734025,
+    40.309928
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "goya",
+   "nombre": "Goya",
+   "glb": "out/goya.glb",
+   "bytes": 733424,
+   "triangulos": 10632,
+   "lineas": [
+    "2",
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.676378,
+    40.424677
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "gran-via",
+   "nombre": "Gran Via",
+   "glb": "out/gran-via.glb",
+   "bytes": 895064,
+   "triangulos": 12972,
+   "lineas": [
+    "1",
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.701804,
+    40.419997
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30,
+    "-4": -42
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "gregorio-maranon",
+   "nombre": "Gregorio Marañon",
+   "glb": "out/gregorio-maranon.glb",
+   "bytes": 561048,
+   "triangulos": 8112,
+   "lineas": [
+    "10",
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.691375,
+    40.437892
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "guzman-el-bueno",
+   "nombre": "Guzman el Bueno",
+   "glb": "out/guzman-el-bueno.glb",
+   "bytes": 867564,
+   "triangulos": 12468,
+   "lineas": [
+    "6",
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.712294,
+    40.446348
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-4": -42
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "henares",
+   "nombre": "Henares",
+   "glb": "out/henares.glb",
+   "bytes": 52940,
+   "triangulos": 768,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.527178,
+    40.417769
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "herrera-oria",
+   "nombre": "Herrera Oria",
+   "glb": "out/herrera-oria.glb",
+   "bytes": 272988,
+   "triangulos": 3960,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.70751,
+    40.484663
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hortaleza",
+   "nombre": "Hortaleza",
+   "glb": "out/hortaleza.glb",
+   "bytes": 48748,
+   "triangulos": 708,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.652573,
+    40.475372
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hospital-12-de-octubre",
+   "nombre": "Hospital 12 de Octubre",
+   "glb": "out/hospital-12-de-octubre.glb",
+   "bytes": 16012,
+   "triangulos": 228,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.695855,
+    40.375031
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hospital-de-fuenlabrada",
+   "nombre": "Hospital de Fuenlabrada",
+   "glb": "out/hospital-de-fuenlabrada.glb",
+   "bytes": 294472,
+   "triangulos": 4260,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.816417,
+    40.285756
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hospital-de-mostoles",
+   "nombre": "Hospital de Mostoles",
+   "glb": "out/hospital-de-mostoles.glb",
+   "bytes": 297148,
+   "triangulos": 4308,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.874712,
+    40.316524
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hospital-del-henares",
+   "nombre": "Hospital del Henares",
+   "glb": "out/hospital-del-henares.glb",
+   "bytes": 40572,
+   "triangulos": 588,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.534535,
+    40.41761
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hospital-infanta-sofia",
+   "nombre": "Hospital Infanta Sofia",
+   "glb": "out/hospital-infanta-sofia.glb",
+   "bytes": 16772,
+   "triangulos": 240,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.611455,
+    40.559769
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "hospital-severo-ochoa",
+   "nombre": "Hospital Severo Ochoa",
+   "glb": "out/hospital-severo-ochoa.glb",
+   "bytes": 260656,
+   "triangulos": 3780,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.767973,
+    40.32177
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ibiza",
+   "nombre": "Ibiza",
+   "glb": "out/ibiza.glb",
+   "bytes": 114320,
+   "triangulos": 1656,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.678575,
+    40.418391
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "iglesia",
+   "nombre": "Iglesia",
+   "glb": "out/iglesia.glb",
+   "bytes": 206000,
+   "triangulos": 3012,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.69898,
+    40.434923
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "islas-filipinas",
+   "nombre": "Islas Filipinas",
+   "glb": "out/islas-filipinas.glb",
+   "bytes": 369556,
+   "triangulos": 5376,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.713729,
+    40.439068
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "jarama",
+   "nombre": "Jarama",
+   "glb": "out/jarama.glb",
+   "bytes": 57196,
+   "triangulos": 828,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.525494,
+    40.422955
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "joaquin-vilumbrales",
+   "nombre": "Joaquin Vilumbrales",
+   "glb": "out/joaquin-vilumbrales.glb",
+   "bytes": 78620,
+   "triangulos": 1140,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.807201,
+    40.349848
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "juan-de-la-cierva",
+   "nombre": "Juan de la Cierva",
+   "glb": "out/juan-de-la-cierva.glb",
+   "bytes": 74504,
+   "triangulos": 1080,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.72224,
+    40.311802
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "julian-besteiro",
+   "nombre": "Julian Besteiro",
+   "glb": "out/julian-besteiro.glb",
+   "bytes": 148728,
+   "triangulos": 2160,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.752659,
+    40.334749
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-almudena",
+   "nombre": "La Almudena",
+   "glb": "out/la-almudena.glb",
+   "bytes": 15948,
+   "triangulos": 228,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.639142,
+    40.423613
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-elipa",
+   "nombre": "La Elipa",
+   "glb": "out/la-elipa.glb",
+   "bytes": 40592,
+   "triangulos": 588,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.650519,
+    40.426617
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-fortuna",
+   "nombre": "La Fortuna",
+   "glb": "out/la-fortuna.glb",
+   "bytes": 40580,
+   "triangulos": 588,
+   "lineas": [
+    "11"
+   ],
+   "origen_wgs84": [
+    -3.777826,
+    40.357953
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-gavia",
+   "nombre": "La Gavia",
+   "glb": "out/la-gavia.glb",
+   "bytes": 36488,
+   "triangulos": 528,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.613463,
+    40.370192
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-granja",
+   "nombre": "La Granja",
+   "glb": "out/la-granja.glb",
+   "bytes": 36520,
+   "triangulos": 528,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.658592,
+    40.5276
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-latina",
+   "nombre": "La Latina",
+   "glb": "out/la-latina.glb",
+   "bytes": 966500,
+   "triangulos": 13980,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.708161,
+    40.41128
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-moraleja",
+   "nombre": "La Moraleja",
+   "glb": "out/la-moraleja.glb",
+   "bytes": 28300,
+   "triangulos": 408,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.635559,
+    40.531956
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-peseta",
+   "nombre": "La Peseta",
+   "glb": "out/la-peseta.glb",
+   "bytes": 40616,
+   "triangulos": 588,
+   "lineas": [
+    "11"
+   ],
+   "origen_wgs84": [
+    -3.756903,
+    40.364224
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-poveda",
+   "nombre": "La Poveda",
+   "glb": "out/la-poveda.glb",
+   "bytes": 459340,
+   "triangulos": 6612,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.477447,
+    40.319016
+   ],
+   "niveles": {
+    "1": 8.0,
+    "0": 0
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "la-rambla",
+   "nombre": "La Rambla",
+   "glb": "out/la-rambla.glb",
+   "bytes": 36544,
+   "triangulos": 528,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.547924,
+    40.425143
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "lacoma",
+   "nombre": "Lacoma",
+   "glb": "out/lacoma.glb",
+   "bytes": 551760,
+   "triangulos": 7980,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.723046,
+    40.485015
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "lago",
+   "nombre": "Lago",
+   "glb": "out/lago.glb",
+   "bytes": 102276,
+   "triangulos": 1476,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.735631,
+    40.416414
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "laguna",
+   "nombre": "Laguna",
+   "glb": "out/laguna.glb",
+   "bytes": 269428,
+   "triangulos": 3912,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.744289,
+    40.39923
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 3,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "las-musas",
+   "nombre": "Las Musas",
+   "glb": "out/las-musas.glb",
+   "bytes": 874868,
+   "triangulos": 12648,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.60788,
+    40.432988
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "las-rosas",
+   "nombre": "Las Rosas",
+   "glb": "out/las-rosas.glb",
+   "bytes": 65464,
+   "triangulos": 948,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.603306,
+    40.423748
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "las-suertes",
+   "nombre": "Las Suertes",
+   "glb": "out/las-suertes.glb",
+   "bytes": 16008,
+   "triangulos": 228,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.599533,
+    40.363228
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "las-tablas",
+   "nombre": "Las Tablas",
+   "glb": "out/las-tablas.glb",
+   "bytes": 28296,
+   "triangulos": 408,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.669443,
+    40.50833
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "lavapies",
+   "nombre": "Lavapies",
+   "glb": "out/lavapies.glb",
+   "bytes": 300320,
+   "triangulos": 4344,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.700904,
+    40.408511
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "leganes-central",
+   "nombre": "Leganes Central",
+   "glb": "out/leganes-central.glb",
+   "bytes": 262340,
+   "triangulos": 3804,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.771537,
+    40.328985
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "legazpi",
+   "nombre": "Legazpi",
+   "glb": "out/legazpi.glb",
+   "bytes": 561072,
+   "triangulos": 8136,
+   "lineas": [
+    "3",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.695082,
+    40.391156
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "lista",
+   "nombre": "Lista",
+   "glb": "out/lista.glb",
+   "bytes": 177456,
+   "triangulos": 2580,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.67541,
+    40.429169
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "loranca",
+   "nombre": "Loranca",
+   "glb": "out/loranca.glb",
+   "bytes": 161012,
+   "triangulos": 2340,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.837683,
+    40.296813
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "los-espartales",
+   "nombre": "Los Espartales",
+   "glb": "out/los-espartales.glb",
+   "bytes": 98348,
+   "triangulos": 1428,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.718198,
+    40.324227
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "lucero",
+   "nombre": "Lucero",
+   "glb": "out/lucero.glb",
+   "bytes": 214884,
+   "triangulos": 3120,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.745337,
+    40.4051
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "manoteras",
+   "nombre": "Manoteras",
+   "glb": "out/manoteras.glb",
+   "bytes": 28228,
+   "triangulos": 408,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.662895,
+    40.476874
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "manuel-becerra",
+   "nombre": "Manuel Becerra",
+   "glb": "out/manuel-becerra.glb",
+   "bytes": 253740,
+   "triangulos": 3696,
+   "lineas": [
+    "2",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.669232,
+    40.427904
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "manuel-de-falla",
+   "nombre": "Manuel de Falla",
+   "glb": "out/manuel-de-falla.glb",
+   "bytes": 36556,
+   "triangulos": 528,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.646879,
+    40.55048
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "manuela-malasana",
+   "nombre": "Manuela Malasaña",
+   "glb": "out/manuela-malasana.glb",
+   "bytes": 181180,
+   "triangulos": 2628,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.864021,
+    40.30903
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "mar-de-cristal",
+   "nombre": "Mar de Cristal",
+   "glb": "out/mar-de-cristal.glb",
+   "bytes": 760544,
+   "triangulos": 11004,
+   "lineas": [
+    "4",
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.638321,
+    40.469405
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "marques-de-la-valdavia",
+   "nombre": "Marques de la Valdavia",
+   "glb": "out/marques-de-la-valdavia.glb",
+   "bytes": 25776,
+   "triangulos": 372,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.637385,
+    40.541024
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "marques-de-vadillo",
+   "nombre": "Marques de Vadillo",
+   "glb": "out/marques-de-vadillo.glb",
+   "bytes": 1010968,
+   "triangulos": 14628,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.71596,
+    40.397356
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "mendez-alvaro",
+   "nombre": "Mendez Alvaro",
+   "glb": "out/mendez-alvaro.glb",
+   "bytes": 273304,
+   "triangulos": 3972,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.678142,
+    40.395376
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "menendez-pelayo",
+   "nombre": "Menendez Pelayo",
+   "glb": "out/menendez-pelayo.glb",
+   "bytes": 1270080,
+   "triangulos": 18384,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.680976,
+    40.404451
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "miguel-hernandez",
+   "nombre": "Miguel Hernandez",
+   "glb": "out/miguel-hernandez.glb",
+   "bytes": 1203092,
+   "triangulos": 17448,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.63951,
+    40.387316
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 3,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "mirasierra",
+   "nombre": "Mirasierra",
+   "glb": "out/mirasierra.glb",
+   "bytes": 90444,
+   "triangulos": 1308,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.716344,
+    40.491098
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "moncloa",
+   "nombre": "Moncloa",
+   "glb": "out/moncloa.glb",
+   "bytes": 967116,
+   "triangulos": 13992,
+   "lineas": [
+    "3",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.71945,
+    40.434995
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "montecarmelo",
+   "nombre": "Montecarmelo",
+   "glb": "out/montecarmelo.glb",
+   "bytes": 40588,
+   "triangulos": 588,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.695751,
+    40.505252
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "mostoles-central",
+   "nombre": "Mostoles Central",
+   "glb": "out/mostoles-central.glb",
+   "bytes": 246260,
+   "triangulos": 3564,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.863542,
+    40.3285
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "noviciado",
+   "nombre": "Noviciado",
+   "glb": "out/noviciado.glb",
+   "bytes": 712312,
+   "triangulos": 12432,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.707419,
+    40.424842
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-5": -50
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {
+    "boca": 1,
+    "escalera_fija": 5,
+    "pasillo": 1,
+    "edificio": 128
+   },
+   "entregable": true
+  },
+  {
+   "id": "nueva-numancia",
+   "nombre": "Nueva Numancia",
+   "glb": "out/nueva-numancia.glb",
+   "bytes": 1273644,
+   "triangulos": 18384,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.664142,
+    40.395538
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "nuevos-ministerios",
+   "nombre": "Nuevos Ministerios",
+   "glb": "out/nuevos-ministerios.glb",
+   "bytes": 361340,
+   "triangulos": 5256,
+   "lineas": [
+    "10",
+    "6",
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.692406,
+    40.446587
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30,
+    "-4": -42
+   },
+   "cotas_estimadas": true,
+   "andenes": 6,
+   "en_cuarentena": [],
+   "avisos": [
+    {
+     "id": "4_155_325",
+     "linea": 8,
+     "dist_acceso_m": 280.1,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    },
+    {
+     "id": "4_155_326",
+     "linea": 8,
+     "dist_acceso_m": 280.5,
+     "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+    }
+   ],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "nunez-de-balboa",
+   "nombre": "Nuñez de Balboa",
+   "glb": "out/nunez-de-balboa.glb",
+   "bytes": 49040,
+   "triangulos": 708,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.680972,
+    40.431455
+   ],
+   "niveles": {
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "o-donnell",
+   "nombre": "O'donnell",
+   "glb": "out/o-donnell.glb",
+   "bytes": 62752,
+   "triangulos": 912,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.668595,
+    40.422888
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "opanel",
+   "nombre": "Opañel",
+   "glb": "out/opanel.glb",
+   "bytes": 263272,
+   "triangulos": 3828,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.723134,
+    40.386904
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "opera",
+   "nombre": "Opera",
+   "glb": "out/opera.glb",
+   "bytes": 662384,
+   "triangulos": 9612,
+   "lineas": [
+    "0",
+    "2",
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.70935,
+    40.418093
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [
+    {
+     "id": "4_237_1",
+     "linea": 0,
+     "nivel": -2,
+     "dist_acceso_m": 39.5,
+     "motivo": "sin largo o ancho de anden: no se dibuja a ciegas"
+    },
+    {
+     "id": "4_237_2",
+     "linea": 0,
+     "nivel": -2,
+     "dist_acceso_m": 38.1,
+     "motivo": "sin largo o ancho de anden: no se dibuja a ciegas"
+    }
+   ],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "oporto",
+   "nombre": "Oporto",
+   "glb": "out/oporto.glb",
+   "bytes": 2729592,
+   "triangulos": 39372,
+   "lineas": [
+    "5",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.731294,
+    40.388466
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pacifico",
+   "nombre": "Pacifico",
+   "glb": "out/pacifico.glb",
+   "bytes": 1878436,
+   "triangulos": 27096,
+   "lineas": [
+    "1",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.674496,
+    40.401667
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "paco-de-lucia",
+   "nombre": "Paco de Lucia",
+   "glb": "out/paco-de-lucia.glb",
+   "bytes": 57172,
+   "triangulos": 828,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.709127,
+    40.499708
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "palos-de-la-frontera",
+   "nombre": "Palos de la Frontera",
+   "glb": "out/palos-de-la-frontera.glb",
+   "bytes": 317124,
+   "triangulos": 4620,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.694233,
+    40.403072
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pan-bendito",
+   "nombre": "Pan Bendito",
+   "glb": "out/pan-bendito.glb",
+   "bytes": 86940,
+   "triangulos": 1260,
+   "lineas": [
+    "11"
+   ],
+   "origen_wgs84": [
+    -3.734169,
+    40.375869
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "parque-de-las-avenidas",
+   "nombre": "Parque de las Avenidas",
+   "glb": "out/parque-de-las-avenidas.glb",
+   "bytes": 954336,
+   "triangulos": 13788,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.662971,
+    40.439448
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "parque-de-los-estados",
+   "nombre": "Parque de los Estados",
+   "glb": "out/parque-de-los-estados.glb",
+   "bytes": 215160,
+   "triangulos": 3120,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.786974,
+    40.286836
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "parque-de-santa-maria",
+   "nombre": "Parque de santa Maria",
+   "glb": "out/parque-de-santa-maria.glb",
+   "bytes": 304692,
+   "triangulos": 4440,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.645242,
+    40.477114
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "parque-europa",
+   "nombre": "Parque Europa",
+   "glb": "out/parque-europa.glb",
+   "bytes": 127808,
+   "triangulos": 1848,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.806323,
+    40.285176
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "parque-lisboa",
+   "nombre": "Parque Lisboa",
+   "glb": "out/parque-lisboa.glb",
+   "bytes": 259332,
+   "triangulos": 3768,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.821196,
+    40.349687
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "parque-oeste",
+   "nombre": "Parque Oeste",
+   "glb": "out/parque-oeste.glb",
+   "bytes": 342684,
+   "triangulos": 4968,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.849339,
+    40.345894
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pavones",
+   "nombre": "Pavones",
+   "glb": "out/pavones.glb",
+   "bytes": 157096,
+   "triangulos": 2280,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.635123,
+    40.400512
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "penagrande",
+   "nombre": "Peñagrande",
+   "glb": "out/penagrande.glb",
+   "bytes": 445740,
+   "triangulos": 6480,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.715824,
+    40.475924
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pinar-de-chamartin",
+   "nombre": "Pinar de Chamartin",
+   "glb": "out/pinar-de-chamartin.glb",
+   "bytes": 74424,
+   "triangulos": 1080,
+   "lineas": [
+    "1",
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.666783,
+    40.480139
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pinar-del-rey",
+   "nombre": "Pinar del Rey",
+   "glb": "out/pinar-del-rey.glb",
+   "bytes": 123092,
+   "triangulos": 1788,
+   "lineas": [
+    "8"
+   ],
+   "origen_wgs84": [
+    -3.648668,
+    40.468001
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pio-xii",
+   "nombre": "Pio Xii",
+   "glb": "out/pio-xii.glb",
+   "bytes": 190312,
+   "triangulos": 2760,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.67579,
+    40.463003
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "piramides",
+   "nombre": "Piramides",
+   "glb": "out/piramides.glb",
+   "bytes": 1910616,
+   "triangulos": 27576,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.711377,
+    40.402598
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pitis",
+   "nombre": "Pitis",
+   "glb": "out/pitis.glb",
+   "bytes": 330424,
+   "triangulos": 4800,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.725891,
+    40.495106
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "plaza-de-castilla",
+   "nombre": "Plaza de Castilla",
+   "glb": "out/plaza-de-castilla.glb",
+   "bytes": 782828,
+   "triangulos": 11352,
+   "lineas": [
+    "1",
+    "10",
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.689127,
+    40.466896
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 6,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "plaza-de-espana",
+   "nombre": "Plaza de España",
+   "glb": "out/plaza-de-espana.glb",
+   "bytes": 539288,
+   "triangulos": 7788,
+   "lineas": [
+    "10",
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.710448,
+    40.423752
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30,
+    "-4": -42,
+    "-5": -50
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "plaza-eliptica",
+   "nombre": "Plaza Eliptica",
+   "glb": "out/plaza-eliptica.glb",
+   "bytes": 693180,
+   "triangulos": 10032,
+   "lineas": [
+    "11",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.718311,
+    40.3846
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "portazgo",
+   "nombre": "Portazgo",
+   "glb": "out/portazgo.glb",
+   "bytes": 553372,
+   "triangulos": 8052,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.658678,
+    40.392661
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pradillo",
+   "nombre": "Pradillo",
+   "glb": "out/pradillo.glb",
+   "bytes": 264204,
+   "triangulos": 3828,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.864889,
+    40.321677
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "principe-de-vergara",
+   "nombre": "Principe de Vergara",
+   "glb": "out/principe-de-vergara.glb",
+   "bytes": 257452,
+   "triangulos": 3744,
+   "lineas": [
+    "2",
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.680181,
+    40.42356
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "principe-pio",
+   "nombre": "Principe Pio",
+   "glb": "out/principe-pio.glb",
+   "bytes": 678972,
+   "triangulos": 9828,
+   "lineas": [
+    "0",
+    "10",
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.720325,
+    40.421031
+   ],
+   "niveles": {
+    "1": 8.0,
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [
+    {
+     "id": "4_238_3",
+     "linea": 0,
+     "nivel": -1,
+     "dist_acceso_m": 60.5,
+     "motivo": "sin largo o ancho de anden: no se dibuja a ciegas"
+    },
+    {
+     "id": "4_238_4",
+     "linea": 0,
+     "nivel": -1,
+     "dist_acceso_m": 47.3,
+     "motivo": "sin largo o ancho de anden: no se dibuja a ciegas"
+    }
+   ],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "prosperidad",
+   "nombre": "Prosperidad",
+   "glb": "out/prosperidad.glb",
+   "bytes": 524136,
+   "triangulos": 7596,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.674819,
+    40.444189
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "pueblo-nuevo",
+   "nombre": "Pueblo Nuevo",
+   "glb": "out/pueblo-nuevo.glb",
+   "bytes": 1106312,
+   "triangulos": 15996,
+   "lineas": [
+    "5",
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.642823,
+    40.435676
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "puente-de-vallecas",
+   "nombre": "Puente de Vallecas",
+   "glb": "out/puente-de-vallecas.glb",
+   "bytes": 858452,
+   "triangulos": 12432,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.669059,
+    40.398192
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "puerta-de-arganda",
+   "nombre": "Puerta de Arganda",
+   "glb": "out/puerta-de-arganda.glb",
+   "bytes": 520408,
+   "triangulos": 7536,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.595975,
+    40.401316
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "puerta-de-toledo",
+   "nombre": "Puerta de Toledo",
+   "glb": "out/puerta-de-toledo.glb",
+   "bytes": 1940680,
+   "triangulos": 28056,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.711047,
+    40.407036
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "puerta-del-angel",
+   "nombre": "Puerta del Angel",
+   "glb": "out/puerta-del-angel.glb",
+   "bytes": 371292,
+   "triangulos": 5388,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.727241,
+    40.413899
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "puerta-del-sur",
+   "nombre": "Puerta del Sur",
+   "glb": "out/puerta-del-sur.glb",
+   "bytes": 285584,
+   "triangulos": 4140,
+   "lineas": [
+    "10",
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.8123,
+    40.345337
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "quevedo",
+   "nombre": "Quevedo",
+   "glb": "out/quevedo.glb",
+   "bytes": 106340,
+   "triangulos": 1548,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.704333,
+    40.433217
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "quintana",
+   "nombre": "Quintana",
+   "glb": "out/quintana.glb",
+   "bytes": 232588,
+   "triangulos": 3384,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.647362,
+    40.433585
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "republica-argentina",
+   "nombre": "Republica Argentina",
+   "glb": "out/republica-argentina.glb",
+   "bytes": 289580,
+   "triangulos": 4212,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.684062,
+    40.443795
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "retiro",
+   "nombre": "Retiro",
+   "glb": "out/retiro.glb",
+   "bytes": 166524,
+   "triangulos": 2424,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.686245,
+    40.420307
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "reyes-catolicos",
+   "nombre": "Reyes Catolicos",
+   "glb": "out/reyes-catolicos.glb",
+   "bytes": 28316,
+   "triangulos": 408,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.623399,
+    40.550375
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "rios-rosas",
+   "nombre": "Rios Rosas",
+   "glb": "out/rios-rosas.glb",
+   "bytes": 585428,
+   "triangulos": 8532,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.701328,
+    40.441975
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "rivas-futura",
+   "nombre": "Rivas Futura",
+   "glb": "out/rivas-futura.glb",
+   "bytes": 344224,
+   "triangulos": 4980,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.524789,
+    40.341342
+   ],
+   "niveles": {
+    "0": 0,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "rivas-urbanizaciones",
+   "nombre": "Rivas Urbanizaciones",
+   "glb": "out/rivas-urbanizaciones.glb",
+   "bytes": 469532,
+   "triangulos": 6756,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.547276,
+    40.366771
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "rivas-vaciamadrid",
+   "nombre": "Rivas Vaciamadrid",
+   "glb": "out/rivas-vaciamadrid.glb",
+   "bytes": 585188,
+   "triangulos": 8412,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.520598,
+    40.328371
+   ],
+   "niveles": {
+    "1": 8.0,
+    "0": 0
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ronda-de-la-comunicacion",
+   "nombre": "Ronda de la Comunicacion",
+   "glb": "out/ronda-de-la-comunicacion.glb",
+   "bytes": 28280,
+   "triangulos": 408,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.662765,
+    40.515535
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ruben-dario",
+   "nombre": "Ruben Dario",
+   "glb": "out/ruben-dario.glb",
+   "bytes": 256244,
+   "triangulos": 3732,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.689542,
+    40.433158
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "sainz-de-baranda",
+   "nombre": "Sainz de Baranda",
+   "glb": "out/sainz-de-baranda.glb",
+   "bytes": 204628,
+   "triangulos": 2976,
+   "lineas": [
+    "6",
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.669514,
+    40.415048
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-bernardo",
+   "nombre": "San Bernardo",
+   "glb": "out/san-bernardo.glb",
+   "bytes": 704032,
+   "triangulos": 10212,
+   "lineas": [
+    "2",
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.705622,
+    40.429838
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-blas",
+   "nombre": "San Blas",
+   "glb": "out/san-blas.glb",
+   "bytes": 999764,
+   "triangulos": 14448,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.615469,
+    40.427992
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-cipriano",
+   "nombre": "San Cipriano",
+   "glb": "out/san-cipriano.glb",
+   "bytes": 66232,
+   "triangulos": 960,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.602394,
+    40.403812
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-cristobal",
+   "nombre": "San Cristobal",
+   "glb": "out/san-cristobal.glb",
+   "bytes": 62012,
+   "triangulos": 900,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.69318,
+    40.341542
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-fermin-orcasur",
+   "nombre": "San Fermin-orcasur",
+   "glb": "out/san-fermin-orcasur.glb",
+   "bytes": 20852,
+   "triangulos": 300,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.694176,
+    40.369991
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-fernando",
+   "nombre": "San Fernando",
+   "glb": "out/san-fernando.glb",
+   "bytes": 36492,
+   "triangulos": 528,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.535414,
+    40.424412
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-francisco",
+   "nombre": "San Francisco",
+   "glb": "out/san-francisco.glb",
+   "bytes": 78668,
+   "triangulos": 1140,
+   "lineas": [
+    "11"
+   ],
+   "origen_wgs84": [
+    -3.739103,
+    40.373599
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-lorenzo",
+   "nombre": "San Lorenzo",
+   "glb": "out/san-lorenzo.glb",
+   "bytes": 260224,
+   "triangulos": 3780,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.639577,
+    40.474471
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "san-nicasio",
+   "nombre": "San Nicasio",
+   "glb": "out/san-nicasio.glb",
+   "bytes": 70312,
+   "triangulos": 1020,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.775874,
+    40.336163
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "santiago-bernabeu",
+   "nombre": "Santiago Bernabeu",
+   "glb": "out/santiago-bernabeu.glb",
+   "bytes": 59608,
+   "triangulos": 864,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.690379,
+    40.451589
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "santo-domingo",
+   "nombre": "Santo Domingo",
+   "glb": "out/santo-domingo.glb",
+   "bytes": 309280,
+   "triangulos": 4500,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.707955,
+    40.421315
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "serrano",
+   "nombre": "Serrano",
+   "glb": "out/serrano.glb",
+   "bytes": 467788,
+   "triangulos": 6804,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.68663,
+    40.425432
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "sevilla",
+   "nombre": "Sevilla",
+   "glb": "out/sevilla.glb",
+   "bytes": 209472,
+   "triangulos": 3048,
+   "lineas": [
+    "2"
+   ],
+   "origen_wgs84": [
+    -3.699251,
+    40.418051
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "sierra-de-guadalupe",
+   "nombre": "Sierra de Guadalupe",
+   "glb": "out/sierra-de-guadalupe.glb",
+   "bytes": 80860,
+   "triangulos": 1176,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.624718,
+    40.382164
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "simancas",
+   "nombre": "Simancas",
+   "glb": "out/simancas.glb",
+   "bytes": 778940,
+   "triangulos": 11292,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.625722,
+    40.427992
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "sol",
+   "nombre": "Sol",
+   "glb": "out/sol.glb",
+   "bytes": 885872,
+   "triangulos": 12876,
+   "lineas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.703261,
+    40.416847
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 5,
+   "en_cuarentena": [
+    {
+     "id": "4_12_27",
+     "linea": 1,
+     "nivel": null,
+     "dist_acceso_m": 30.9,
+     "motivo": "el dato no le asigna nivel al anden"
+    }
+   ],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "suanzes",
+   "nombre": "Suanzes",
+   "glb": "out/suanzes.glb",
+   "bytes": 1414716,
+   "triangulos": 20448,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.62684,
+    40.440851
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "tetuan",
+   "nombre": "Tetuan",
+   "glb": "out/tetuan.glb",
+   "bytes": 333572,
+   "triangulos": 4860,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.69825,
+    40.460552
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "tirso-de-molina",
+   "nombre": "Tirso de Molina",
+   "glb": "out/tirso-de-molina.glb",
+   "bytes": 641868,
+   "triangulos": 9300,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.704655,
+    40.412348
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "torre-arias",
+   "nombre": "Torre Arias",
+   "glb": "out/torre-arias.glb",
+   "bytes": 1206580,
+   "triangulos": 17448,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.616995,
+    40.443743
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "tres-olivos",
+   "nombre": "Tres Olivos",
+   "glb": "out/tres-olivos.glb",
+   "bytes": 83184,
+   "triangulos": 1200,
+   "lineas": [
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.695203,
+    40.501205
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "tribunal",
+   "nombre": "Tribunal",
+   "glb": "out/tribunal.glb",
+   "bytes": 323868,
+   "triangulos": 4704,
+   "lineas": [
+    "1",
+    "10"
+   ],
+   "origen_wgs84": [
+    -3.701589,
+    40.42609
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20,
+    "-3": -30
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "universidad-rey-juan-carlos",
+   "nombre": "Universidad Rey Juan Carlos",
+   "glb": "out/universidad-rey-juan-carlos.glb",
+   "bytes": 223380,
+   "triangulos": 3240,
+   "lineas": [
+    "12"
+   ],
+   "origen_wgs84": [
+    -3.87218,
+    40.335123
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "urgel",
+   "nombre": "Urgel",
+   "glb": "out/urgel.glb",
+   "bytes": 817372,
+   "triangulos": 11844,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.723605,
+    40.393352
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "usera",
+   "nombre": "Usera",
+   "glb": "out/usera.glb",
+   "bytes": 269412,
+   "triangulos": 3912,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.706896,
+    40.387097
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "valdeacederas",
+   "nombre": "Valdeacederas",
+   "glb": "out/valdeacederas.glb",
+   "bytes": 572928,
+   "triangulos": 8340,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.695062,
+    40.464424
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "valdebernardo",
+   "nombre": "Valdebernardo",
+   "glb": "out/valdebernardo.glb",
+   "bytes": 244716,
+   "triangulos": 3552,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.621559,
+    40.400047
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "valdecarros",
+   "nombre": "Valdecarros",
+   "glb": "out/valdecarros.glb",
+   "bytes": 15976,
+   "triangulos": 228,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.59316,
+    40.360068
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "valdezarza",
+   "nombre": "Valdezarza",
+   "glb": "out/valdezarza.glb",
+   "bytes": 578628,
+   "triangulos": 8364,
+   "lineas": [
+    "7"
+   ],
+   "origen_wgs84": [
+    -3.715972,
+    40.464824
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "velazquez",
+   "nombre": "Velazquez",
+   "glb": "out/velazquez.glb",
+   "bytes": 447596,
+   "triangulos": 6504,
+   "lineas": [
+    "4"
+   ],
+   "origen_wgs84": [
+    -3.682918,
+    40.425033
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ventas",
+   "nombre": "Ventas",
+   "glb": "out/ventas.glb",
+   "bytes": 479272,
+   "triangulos": 6960,
+   "lineas": [
+    "2",
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.663632,
+    40.430885
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 4,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ventilla",
+   "nombre": "Ventilla",
+   "glb": "out/ventilla.glb",
+   "bytes": 73836,
+   "triangulos": 1068,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.695883,
+    40.469435
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "ventura-rodriguez",
+   "nombre": "Ventura Rodriguez",
+   "glb": "out/ventura-rodriguez.glb",
+   "bytes": 140268,
+   "triangulos": 2040,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.713413,
+    40.427087
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "vicalvaro",
+   "nombre": "Vicalvaro",
+   "glb": "out/vicalvaro.glb",
+   "bytes": 103424,
+   "triangulos": 1500,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.608859,
+    40.404216
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "vicente-aleixandre",
+   "nombre": "Vicente Aleixandre",
+   "glb": "out/vicente-aleixandre.glb",
+   "bytes": 649388,
+   "triangulos": 9408,
+   "lineas": [
+    "6"
+   ],
+   "origen_wgs84": [
+    -3.719427,
+    40.446436
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "villa-de-vallecas",
+   "nombre": "Villa de Vallecas",
+   "glb": "out/villa-de-vallecas.glb",
+   "bytes": 16660,
+   "triangulos": 240,
+   "lineas": [
+    "1"
+   ],
+   "origen_wgs84": [
+    -3.621297,
+    40.379599
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "villaverde-alto",
+   "nombre": "Villaverde Alto",
+   "glb": "out/villaverde-alto.glb",
+   "bytes": 24900,
+   "triangulos": 360,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.71199,
+    40.341229
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "villaverde-bajo-cruce",
+   "nombre": "Villaverde Bajo Cruce",
+   "glb": "out/villaverde-bajo-cruce.glb",
+   "bytes": 16680,
+   "triangulos": 240,
+   "lineas": [
+    "3"
+   ],
+   "origen_wgs84": [
+    -3.692649,
+    40.350895
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "vinateros",
+   "nombre": "Vinateros",
+   "glb": "out/vinateros.glb",
+   "bytes": 166844,
+   "triangulos": 2424,
+   "lineas": [
+    "9"
+   ],
+   "origen_wgs84": [
+    -3.652734,
+    40.41024
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  },
+  {
+   "id": "vista-alegre",
+   "nombre": "Vista Alegre",
+   "glb": "out/vista-alegre.glb",
+   "bytes": 2222128,
+   "triangulos": 32100,
+   "lineas": [
+    "5"
+   ],
+   "origen_wgs84": [
+    -3.739825,
+    40.388847
+   ],
+   "niveles": {
+    "0": 0,
+    "-1": -10,
+    "-2": -20
+   },
+   "cotas_estimadas": true,
+   "andenes": 2,
+   "en_cuarentena": [],
+   "avisos": [],
+   "elementos_reales_osm": {},
+   "entregable": true
+  }
+ ]
+}

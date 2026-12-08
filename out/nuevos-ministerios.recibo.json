@@ -1,0 +1,82 @@
+{
+ "estacion": "Nuevos Ministerios",
+ "id": "nuevos-ministerios",
+ "glb": "out/nuevos-ministerios.glb",
+ "bytes": 1078980,
+ "triangulos": 15640,
+ "primitivas": 1268,
+ "segundos": 0.035,
+ "glb_valido": true,
+ "cotas": {
+  "0": {
+   "cota_m": 0,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "calle"
+   ]
+  },
+  "-1": {
+   "cota_m": -10,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "correspondencia",
+    "vestibulo"
+   ]
+  },
+  "-2": {
+   "cota_m": -20,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "correspondencia",
+    "vestibulo",
+    "anden"
+   ]
+  },
+  "-3": {
+   "cota_m": -30,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "correspondencia",
+    "vestibulo",
+    "anden"
+   ]
+  },
+  "-4": {
+   "cota_m": -42,
+   "fuente": "estimada (10 m/nivel; confianza baja)",
+   "tipos": [
+    "anden"
+   ]
+  }
+ },
+ "cotas_estimadas": true,
+ "envolvente_m": [
+  393.9,
+  506.5
+ ],
+ "cuarentena": [],
+ "avisos": [
+  {
+   "id": "4_155_325",
+   "linea": 8,
+   "dist_acceso_m": 280.1,
+   "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+  },
+  {
+   "id": "4_155_326",
+   "linea": 8,
+   "dist_acceso_m": 280.5,
+   "aviso": "lejos de la boca/vestibulo mas cercano, pero sobre su via"
+  }
+ ],
+ "elementos_osm": {
+  "anden": 6,
+  "escalera_fija": 1,
+  "pasillo": 3,
+  "edificio": 16
+ },
+ "elementos_esquematicos": false,
+ "andenes_dibujados": 6,
+ "fallos": [],
+ "entregable": true
+}
